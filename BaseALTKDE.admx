@@ -1216,6 +1216,40 @@
           </boolean>
       </elements>
     </policy>
+  <policy name="kde-powerdevil-battery-brightness" class="User" displayName="$(string.kde-powerdevil-battery-brightness)"
+    explainText="$(string.kde-powerdevil-battery-brightness_help)"
+    presentation="$(presentation.kde-powerdevil-battery-brightness-pr)"
+    key="Software\BaseALT\Policies\KDE\powerdevilrc\Battery)(Keyboard">
+    <parentCategory ref="system:ALT_PowerManagement_KDE6_Battery" />
+    <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <decimal id="kde-powerdevil-battery-brightness-keyboardbrightness_setter" valueName="KeyboardBrightness" minValue="0" maxValue="100"/>
+        <boolean id="kde-powerdevil-battery-brightness-keyboardbrightness_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Keyboard.KeyboardBrightness" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_setter" valueName="UseProfileSpecificKeyboardBrightness" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Keyboard.UseProfileSpecificKeyboardBrightness" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
   
   </policies>
 </policyDefinitions>

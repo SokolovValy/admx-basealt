@@ -455,6 +455,16 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
+      <string id="kde-powerdevil-battery-brightness">Подсветка клавиатуры (питание от батареи)</string>
+      <string id="kde-powerdevil-battery-brightness_help">Политика позволяет настраивать яркость подсветки клавиатуры при режиме питания от батареи.
+
+Яркость подсветки клавиатуры: диапазон значений от 0 до 100;
+
+Использовать собственную яркость для данного режима питания: включает или отключает индивидуальную настройку яркости подсветки для этого режима.
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       
       <string id="kde-powerdevil-act-none">Ничего не делать</string>
       <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
@@ -703,6 +713,12 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-battery-screen-turnoffdisplay-locked-timeout_blocker">Блокировать</checkBox>
         <checkBox refId="kde-powerdevil-battery-screen-lockbeforeturnoff_setter">Блокировать экран перед выключением экрана</checkBox>
         <checkBox refId="kde-powerdevil-battery-screen-lockbeforeturnoff_blocker">Блокировать</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-battery-brightness-pr">
+        <decimalTextBox refId="kde-powerdevil-battery-brightness-keyboardbrightness_setter" defaultValue="100">Яркость подсветки клавиатуры (в процентах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness_blocker">Блокировать</checkBox>
+        <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_setter">Использовать собственную яркость клавиатуры для этого профиля</checkBox>
+        <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_blocker">Блокировать</checkBox>
       </presentation>
       
 </presentationTable>

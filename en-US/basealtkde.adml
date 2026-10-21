@@ -455,6 +455,16 @@ Time is specified in seconds (the graphical settings display values in minutes),
 The "Block" option is necessary to prevent the user from changing this setting.
 
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
+      <string id="kde-powerdevil-battery-brightness">Keyboard backlight (battery power)</string>
+      <string id="kde-powerdevil-battery-brightness_help">This policy allows you to adjust the keyboard backlight brightness in battery mode.
+
+Keyboard backlight brightness: range of values from 0 to 100;
+
+Use profile-specific brightness: enables or disables a separate brightness setting for this power supply mode.
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
       
       <string id="kde-powerdevil-act-none">Do nothing</string>
       <string id="kde-powerdevil-act-sleep">Sleep (suspend to RAM)</string>
@@ -703,6 +713,12 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
         <checkBox refId="kde-powerdevil-battery-screen-turnoffdisplay-locked-timeout_blocker">Block</checkBox>
         <checkBox refId="kde-powerdevil-battery-screen-lockbeforeturnoff_setter">Lock the screen before turning off the display</checkBox>
         <checkBox refId="kde-powerdevil-battery-screen-lockbeforeturnoff_blocker">Block</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-battery-brightness-pr">
+        <decimalTextBox refId="kde-powerdevil-battery-brightness-keyboardbrightness_setter" defaultValue="100">Keyboard backlight brightness (in percent):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness_blocker">Block</checkBox>
+        <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_setter">Use profile-specific keyboard brightness</checkBox>
+        <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_blocker">Block</checkBox>
       </presentation>
       
 </presentationTable>
