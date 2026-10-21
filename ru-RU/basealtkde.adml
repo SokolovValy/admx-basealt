@@ -495,6 +495,34 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
+      <string id="kde-powerdevil-lowbattery-screen">Экран (питание при низком заряде)</string>
+      <string id="kde-powerdevil-lowbattery-screen_help">Политика позволяет настраивать энергосбережение экрана при низком уровне заряда.
+
+Затемнение экрана при простое: включает или отключает затемнение экрана;
+
+Время до затемнения экрана: диапазон значений от 1 до 86400 секунд;
+
+Выключение экрана при простое: включает или отключает выключение экрана;
+
+Время до выключения экрана: диапазон значений от 1 до 86400 секунд;
+
+Время до выключения экрана после блокировки: диапазон значений от 1 до 86400 секунд;
+
+Блокировка экрана до выключения: включает или отключает блокировку экрана до выключения.
+
+Время задаётся в секундах (в графических настройках значения указываются в минутах), например:
+
+60 секунд — 1 минута;
+
+300 секунд — 5 минут;
+
+600 секунд — 10 минут.
+
+Примечание: режим «При низком заряде» включается, когда уровень заряда батареи становится ниже уровня низкого заряда (см. политику «Управление зарядом батареи»).
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       
       <string id="kde-powerdevil-act-none">Ничего не делать</string>
       <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
@@ -765,6 +793,20 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-battery-buttons-lidaction_blocker">Блокировать</checkBox>
         <checkBox refId="kde-powerdevil-battery-buttons-inhibitlid_setter">Игнорировать закрытие крышки при подключённом внешнем мониторе</checkBox>
         <checkBox refId="kde-powerdevil-battery-buttons-inhibitlid_blocker">Блокировать</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-lowbattery-screen-pr">
+        <checkBox refId="kde-powerdevil-lowbattery-screen-dimdisplay_setter">Затемнять экран при простое</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-dimdisplay_blocker">Блокировать</checkBox>
+        <decimalTextBox refId="kde-powerdevil-lowbattery-screen-dimdisplay-timeout_setter" defaultValue="30">Время до затемнения экрана при простое (в секундах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-dimdisplay-timeout_blocker">Блокировать</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay_setter">Выключать экран при простое</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay_blocker">Блокировать</checkBox>
+        <decimalTextBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-timeout_setter" defaultValue="300">Время до выключения экрана при простое (в секундах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-timeout_blocker">Блокировать</checkBox>
+        <decimalTextBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-locked-timeout_setter" defaultValue="60">Время до выключения экрана после блокировки (в секундах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-locked-timeout_blocker">Блокировать</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-lockbeforeturnoff_setter">Блокировать экран перед выключением экрана</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-lockbeforeturnoff_blocker">Блокировать</checkBox>
       </presentation>
       
 </presentationTable>

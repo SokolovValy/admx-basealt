@@ -495,6 +495,34 @@ Ignore lid closing when an external monitor is connected: if enabled, the select
 The "Block" option is necessary to prevent the user from changing this setting.
 
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
+      <string id="kde-powerdevil-lowbattery-screen">Screen (low battery)</string>
+      <string id="kde-powerdevil-lowbattery-screen_help">This policy allows you to adjust the screen power saving at low battery level.
+
+Dim the screen when idle: enables or disables screen dimming;
+
+Time before the screen is dimmed: range of values from 1 to 86400 seconds;
+
+Turn off the screen when idle: enables or disables turning off the screen;
+
+Time before the screen turns off: range of values from 1 to 86400 seconds;
+
+Time before the screen turns off after locking: range of values from 1 to 86400 seconds;
+
+Lock the screen before turning it off: enables or disables locking the screen before turning it off.
+
+Time is specified in seconds (the graphical settings display values in minutes), for example:
+
+60 seconds — 1 minute;
+
+300 seconds — 5 minutes;
+
+600 seconds — 10 minutes.
+
+Note: the "Low battery" mode turns on when the battery charge drops below the low battery level (see the "Battery management" policy).
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
       
       <string id="kde-powerdevil-act-none">Do nothing</string>
       <string id="kde-powerdevil-act-sleep">Sleep (suspend to RAM)</string>
@@ -765,6 +793,20 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
         <checkBox refId="kde-powerdevil-battery-buttons-lidaction_blocker">Block</checkBox>
         <checkBox refId="kde-powerdevil-battery-buttons-inhibitlid_setter">Ignore lid closing when an external monitor is connected</checkBox>
         <checkBox refId="kde-powerdevil-battery-buttons-inhibitlid_blocker">Block</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-lowbattery-screen-pr">
+        <checkBox refId="kde-powerdevil-lowbattery-screen-dimdisplay_setter">Dim display when idle</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-dimdisplay_blocker">Block</checkBox>
+        <decimalTextBox refId="kde-powerdevil-lowbattery-screen-dimdisplay-timeout_setter" defaultValue="30">Time until the display is dimmed when idle (in seconds):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-dimdisplay-timeout_blocker">Block</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay_setter">Turn off display when idle</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay_blocker">Block</checkBox>
+        <decimalTextBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-timeout_setter" defaultValue="300">Time until the display turns off when idle (in seconds):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-timeout_blocker">Block</checkBox>
+        <decimalTextBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-locked-timeout_setter" defaultValue="60">Time until the display turns off after locking (in seconds):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-turnoffdisplay-locked-timeout_blocker">Block</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-lockbeforeturnoff_setter">Lock the screen before turning off the display</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-screen-lockbeforeturnoff_blocker">Block</checkBox>
       </presentation>
       
 </presentationTable>
