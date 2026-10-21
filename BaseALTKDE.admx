@@ -737,5 +737,90 @@
           </boolean>
       </elements>
     </policy>
+  <policy name="kde-powerdevil-profile" class="User" displayName="$(string.kde-powerdevil-profile)"
+    explainText="$(string.kde-powerdevil-profile_help)"
+    presentation="$(presentation.kde-powerdevil-profile-pr)"
+    key="Software\BaseALT\Policies\KDE\powerdevilrc">
+    <parentCategory ref="system:ALT_PowerManagement_KDE6" />
+    <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <enum id="kde-powerdevil-ac-profile-powerprofile_setter" key="Software\BaseALT\Policies\KDE\powerdevilrc\AC)(Performance" valueName="PowerProfile" required="true">
+          <item displayName="$(string.kde-powerdevil-prof-powersaver)">
+            <value>
+              <string>power-saver</string>
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-prof-balanced)">
+            <value>
+              <string>balanced</string>
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-prof-performance)">
+            <value>
+              <string>performance</string>
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-ac-profile-powerprofile_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.AC)(Performance.PowerProfile" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <enum id="kde-powerdevil-battery-profile-powerprofile_setter" key="Software\BaseALT\Policies\KDE\powerdevilrc\Battery)(Performance" valueName="PowerProfile" required="true">
+          <item displayName="$(string.kde-powerdevil-prof-powersaver)">
+            <value>
+              <string>power-saver</string>
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-prof-balanced)">
+            <value>
+              <string>balanced</string>
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-prof-performance)">
+            <value>
+              <string>performance</string>
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-battery-profile-powerprofile_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Performance.PowerProfile" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <enum id="kde-powerdevil-lowbattery-profile-powerprofile_setter" key="Software\BaseALT\Policies\KDE\powerdevilrc\LowBattery)(Performance" valueName="PowerProfile" required="true">
+          <item displayName="$(string.kde-powerdevil-prof-powersaver)">
+            <value>
+              <string>power-saver</string>
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-prof-balanced)">
+            <value>
+              <string>balanced</string>
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-prof-performance)">
+            <value>
+              <string>performance</string>
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-lowbattery-profile-powerprofile_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.LowBattery)(Performance.PowerProfile" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
+  
   </policies>
 </policyDefinitions>

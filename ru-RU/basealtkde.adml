@@ -354,6 +354,19 @@ smb://computername/share/image.png — путь в формате Linux к из�
       <string id="kde-browserapp-firefox">Firefox</string>
       <string id="kde-browserapp-chromium">Chromium-gost</string>
 
+      <string id="kde-powerdevil-profile">Профиль производительности</string>
+      <string id="kde-powerdevil-profile_help">Политика позволяет настраивать профиль производительности для каждой схемы электропитания: питание от сети, питание от батареи и питание при низком заряде.
+
+Профиль производительности: «Экономия заряда», «Баланс» или «Производительность».
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.
+      </string>
+      
+      <string id="kde-powerdevil-prof-powersaver">Экономия энергии (power-saver)</string>
+      <string id="kde-powerdevil-prof-balanced">Баланс (balanced)</string>
+      <string id="kde-powerdevil-prof-performance">Производительность (performance)</string>
       </stringTable>
     <presentationTable>
       <presentation id="kde-win-activate-pr">
@@ -530,6 +543,15 @@ smb://computername/share/image.png — путь в формате Linux к из�
         </decimalTextBox>
         <checkBox refId="kde-screenlocker-lockgrace_blocker">Блокировать настройку времени автоматической разблокировки</checkBox>
       </presentation>
-     </presentationTable>
+           <presentation id="kde-powerdevil-profile-pr">
+          <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-ac-profile-powerprofile_setter">Питание от сети:</dropdownList>
+          <checkBox refId="kde-powerdevil-ac-profile-powerprofile_blocker">Блокировать</checkBox>
+          <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-battery-profile-powerprofile_setter">Питание от батареи:</dropdownList>
+          <checkBox refId="kde-powerdevil-battery-profile-powerprofile_blocker">Блокировать</checkBox>
+          <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-lowbattery-profile-powerprofile_setter">Питание при низком заряде:</dropdownList>
+          <checkBox refId="kde-powerdevil-lowbattery-profile-powerprofile_blocker">Блокировать</checkBox>
+      </presentation>
+      
+</presentationTable>
   </resources>
 </policyDefinitionResources>

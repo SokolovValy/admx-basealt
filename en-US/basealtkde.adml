@@ -354,6 +354,19 @@ The “Block” option is necessary to prevent the user from changing this setti
       <string id="kde-browserapp-firefox">Firefox</string>
       <string id="kde-browserapp-chromium">Chromium-gost</string>
 
+      <string id="kde-powerdevil-profile">Power profile</string>
+      <string id="kde-powerdevil-profile_help">This policy allows you to configure the power profile for each power supply scheme: AC power, battery power, and low battery power.
+
+Power profile: "Power Saver", "Balanced", or "Performance".
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.
+      </string>
+      
+      <string id="kde-powerdevil-prof-powersaver">Power saver (power-saver)</string>
+      <string id="kde-powerdevil-prof-balanced">Balanced (balanced)</string>
+      <string id="kde-powerdevil-prof-performance">Performance (performance)</string>
       </stringTable>
     <presentationTable>
       <presentation id="kde-win-activate-pr">
@@ -530,6 +543,15 @@ The “Block” option is necessary to prevent the user from changing this setti
         </decimalTextBox>
         <checkBox refId="kde-screenlocker-lockgrace_blocker">Lock automatic unlock time setting</checkBox>
       </presentation>
-     </presentationTable>
+           <presentation id="kde-powerdevil-profile-pr">
+          <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-ac-profile-powerprofile_setter">AC power:</dropdownList>
+          <checkBox refId="kde-powerdevil-ac-profile-powerprofile_blocker">Block</checkBox>
+          <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-battery-profile-powerprofile_setter">Battery power:</dropdownList>
+          <checkBox refId="kde-powerdevil-battery-profile-powerprofile_blocker">Block</checkBox>
+          <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-lowbattery-profile-powerprofile_setter">Low battery power:</dropdownList>
+          <checkBox refId="kde-powerdevil-lowbattery-profile-powerprofile_blocker">Block</checkBox>
+      </presentation>
+      
+</presentationTable>
   </resources>
 </policyDefinitionResources>
