@@ -120,6 +120,18 @@
     <category name="ALT_PowerManagement_KDE" displayName="$(string.ALT_PowerManagement_KDE)" explainText="$(string.ALT_PowerManagement_KDE_Help)">
       <parentCategory ref="ALT_Settings_KDE" />
     </category>
+    <category name="ALT_PowerManagement_KDE6" displayName="$(string.ALT_PowerManagement_KDE6)" explainText="$(string.ALT_PowerManagement_KDE6_Help)">
+      <parentCategory ref="ALT_Settings_KDE" />
+    </category>
+    <category name="ALT_PowerManagement_KDE6_AC" displayName="$(string.ALT_PowerManagement_KDE6_AC)" explainText="$(string.ALT_PowerManagement_KDE6_AC_Help)">
+      <parentCategory ref="ALT_PowerManagement_KDE6" />
+    </category>
+    <category name="ALT_PowerManagement_KDE6_Battery" displayName="$(string.ALT_PowerManagement_KDE6_Battery)" explainText="$(string.ALT_PowerManagement_KDE6_Battery_Help)">
+      <parentCategory ref="ALT_PowerManagement_KDE6" />
+    </category>
+    <category name="ALT_PowerManagement_KDE6_LowBattery" displayName="$(string.ALT_PowerManagement_KDE6_LowBattery)" explainText="$(string.ALT_PowerManagement_KDE6_LowBattery_Help)">
+      <parentCategory ref="ALT_PowerManagement_KDE6" />
+    </category>
     <category name="ALT_Appearance_KDE" displayName="$(string.ALT_Appearance_KDE)" explainText="$(string.ALT_Appearance_KDE_Help)">
       <parentCategory ref="ALT_Settings_KDE" />
     </category>
