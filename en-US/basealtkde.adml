@@ -390,6 +390,26 @@ Use profile-specific brightness: enables or disables a separate brightness setti
 The "Block" option is necessary to prevent the user from changing this setting.
 
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
+      <string id="kde-powerdevil-ac-suspend">Session suspend (AC power)</string>
+      <string id="kde-powerdevil-ac-suspend_help">This policy allows you to adjust the automatic session suspend in mains power mode.
+
+Action on inactivity: "Do nothing", "Sleep", or "Hibernate";
+
+Time before the session is suspended: range of values from 1 to 86400 seconds;
+
+Session suspend method: "Sleep", "Hybrid suspend", or "Suspend, then hibernate".
+
+Time is specified in seconds (the graphical settings display values in minutes), for example:
+
+60 seconds — 1 minute;
+
+300 seconds — 5 minutes;
+
+600 seconds — 10 minutes.
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
       <string id="kde-powerdevil-profile">Power profile</string>
       <string id="kde-powerdevil-profile_help">This policy allows you to configure the power profile for each power supply scheme: AC power, battery power, and low battery power.
 
@@ -400,6 +420,12 @@ The "Block" option is necessary to prevent the user from changing this setting.
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.
       </string>
       
+      <string id="kde-powerdevil-act-none">Do nothing</string>
+      <string id="kde-powerdevil-act-sleep">Sleep (suspend to RAM)</string>
+      <string id="kde-powerdevil-act-hibernate">Hibernate</string>
+      <string id="kde-powerdevil-sleep-ram">Sleep (suspend to RAM)</string>
+      <string id="kde-powerdevil-sleep-hybrid">Hybrid suspend</string>
+      <string id="kde-powerdevil-sleep-then-hibernate">Suspend, then hibernate</string>
       <string id="kde-powerdevil-prof-powersaver">Power saver (power-saver)</string>
       <string id="kde-powerdevil-prof-balanced">Balanced (balanced)</string>
       <string id="kde-powerdevil-prof-performance">Performance (performance)</string>
@@ -598,6 +624,14 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
         <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness_blocker">Block</checkBox>
         <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_setter">Use profile-specific keyboard brightness</checkBox>
         <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_blocker">Block</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-ac-suspend-pr">
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-ac-suspend-autosuspendaction_setter">Action on inactivity (auto suspend):</dropdownList>
+        <checkBox refId="kde-powerdevil-ac-suspend-autosuspendaction_blocker">Block</checkBox>
+        <decimalTextBox refId="kde-powerdevil-ac-suspend-autosuspend-timeout_setter" defaultValue="600">Time until auto suspend (in seconds):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-ac-suspend-autosuspend-timeout_blocker">Block</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-ac-suspend-sleepmode_setter">Session suspend method:</dropdownList>
+        <checkBox refId="kde-powerdevil-ac-suspend-sleepmode_blocker">Block</checkBox>
       </presentation>
       <presentation id="kde-powerdevil-profile-pr">
           <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-ac-profile-powerprofile_setter">AC power:</dropdownList>

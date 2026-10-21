@@ -390,6 +390,26 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
+      <string id="kde-powerdevil-ac-suspend">Приостановка сеанса (питание от сети)</string>
+      <string id="kde-powerdevil-ac-suspend_help">Политика позволяет настраивать автоматическую приостановку сеанса при режиме питания от сети.
+
+Действие при неактивности: «Ничего не делать», «Ждущий режим» или «Спящий режим»;
+
+Время до приостановки сеанса: диапазон значений от 1 до 86400 секунд;
+
+Способ приостановки сеанса: «Ждущий режим», «Гибридный режим» или «Ждущий, затем спящий режим».
+
+Время задаётся в секундах (в графических настройках значения указываются в минутах), например:
+
+60 секунд — 1 минута;
+
+300 секунд — 5 минут;
+
+600 секунд — 10 минут.
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       <string id="kde-powerdevil-profile">Профиль производительности</string>
       <string id="kde-powerdevil-profile_help">Политика позволяет настраивать профиль производительности для каждой схемы электропитания: питание от сети, питание от батареи и питание при низком заряде.
 
@@ -400,6 +420,12 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.
       </string>
       
+      <string id="kde-powerdevil-act-none">Ничего не делать</string>
+      <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
+      <string id="kde-powerdevil-act-hibernate">Спящий режим (гибернация)</string>
+      <string id="kde-powerdevil-sleep-ram">Ждущий режим (suspend to RAM)</string>
+      <string id="kde-powerdevil-sleep-hybrid">Гибридный сон</string>
+      <string id="kde-powerdevil-sleep-then-hibernate">Ждущий режим с переходом в спящий</string>
       <string id="kde-powerdevil-prof-powersaver">Экономия энергии (power-saver)</string>
       <string id="kde-powerdevil-prof-balanced">Баланс (balanced)</string>
       <string id="kde-powerdevil-prof-performance">Производительность (performance)</string>
@@ -598,6 +624,14 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness_blocker">Блокировать</checkBox>
         <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_setter">Использовать собственную яркость клавиатуры для этого профиля</checkBox>
         <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_blocker">Блокировать</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-ac-suspend-pr">
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-ac-suspend-autosuspendaction_setter">Действие при неактивности (автоприостановка):</dropdownList>
+        <checkBox refId="kde-powerdevil-ac-suspend-autosuspendaction_blocker">Блокировать</checkBox>
+        <decimalTextBox refId="kde-powerdevil-ac-suspend-autosuspend-timeout_setter" defaultValue="600">Время до автоприостановки (в секундах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-ac-suspend-autosuspend-timeout_blocker">Блокировать</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-ac-suspend-sleepmode_setter">Способ приостановки сеанса:</dropdownList>
+        <checkBox refId="kde-powerdevil-ac-suspend-sleepmode_blocker">Блокировать</checkBox>
       </presentation>
       <presentation id="kde-powerdevil-profile-pr">
           <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-ac-profile-powerprofile_setter">Питание от сети:</dropdownList>
