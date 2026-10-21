@@ -465,6 +465,26 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
+      <string id="kde-powerdevil-battery-suspend">Приостановка сеанса (питание от батареи)</string>
+      <string id="kde-powerdevil-battery-suspend_help">Политика позволяет настраивать автоматическую приостановку сеанса при режиме питания от батареи.
+
+Действие при неактивности: «Ничего не делать», «Ждущий режим» или «Спящий режим»;
+
+Время до приостановки сеанса: диапазон значений от 1 до 86400 секунд;
+
+Способ приостановки сеанса: «Ждущий режим», «Гибридный режим» или «Ждущий, затем спящий режим».
+
+Время задаётся в секундах (в графических настройках значения указываются в минутах), например:
+
+60 секунд — 1 минута;
+
+300 секунд — 5 минут;
+
+600 секунд — 10 минут.
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       
       <string id="kde-powerdevil-act-none">Ничего не делать</string>
       <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
@@ -719,6 +739,14 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness_blocker">Блокировать</checkBox>
         <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_setter">Использовать собственную яркость клавиатуры для этого профиля</checkBox>
         <checkBox refId="kde-powerdevil-battery-brightness-keyboardbrightness-useprofile_blocker">Блокировать</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-battery-suspend-pr">
+        <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-battery-suspend-autosuspendaction_setter">Действие при неактивности (автоприостановка):</dropdownList>
+        <checkBox refId="kde-powerdevil-battery-suspend-autosuspendaction_blocker">Блокировать</checkBox>
+        <decimalTextBox refId="kde-powerdevil-battery-suspend-autosuspend-timeout_setter" defaultValue="600">Время до автоприостановки (в секундах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-battery-suspend-autosuspend-timeout_blocker">Блокировать</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-battery-suspend-sleepmode_setter">Способ приостановки сеанса:</dropdownList>
+        <checkBox refId="kde-powerdevil-battery-suspend-sleepmode_blocker">Блокировать</checkBox>
       </presentation>
       
 </presentationTable>

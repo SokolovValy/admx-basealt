@@ -1250,6 +1250,74 @@
           </boolean>
       </elements>
     </policy>
+  <policy name="kde-powerdevil-battery-suspend" class="User" displayName="$(string.kde-powerdevil-battery-suspend)"
+    explainText="$(string.kde-powerdevil-battery-suspend_help)"
+    presentation="$(presentation.kde-powerdevil-battery-suspend-pr)"
+    key="Software\BaseALT\Policies\KDE\powerdevilrc\Battery)(SuspendAndShutdown">
+    <parentCategory ref="system:ALT_PowerManagement_KDE6_Battery" />
+    <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <enum id="kde-powerdevil-battery-suspend-autosuspendaction_setter" valueName="AutoSuspendAction" required="true">
+          <item displayName="$(string.kde-powerdevil-act-none)">
+            <value>
+              <decimal value="0" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-sleep)">
+            <value>
+              <decimal value="1" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-hibernate)">
+            <value>
+              <decimal value="2" />
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-battery-suspend-autosuspendaction_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(SuspendAndShutdown.AutoSuspendAction" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <decimal id="kde-powerdevil-battery-suspend-autosuspend-timeout_setter" valueName="AutoSuspendIdleTimeoutSec" minValue="1" maxValue="86400"/>
+        <boolean id="kde-powerdevil-battery-suspend-autosuspend-timeout_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(SuspendAndShutdown.AutoSuspendIdleTimeoutSec" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <enum id="kde-powerdevil-battery-suspend-sleepmode_setter" valueName="SleepMode" required="true">
+          <item displayName="$(string.kde-powerdevil-sleep-ram)">
+            <value>
+              <decimal value="1" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-sleep-hybrid)">
+            <value>
+              <decimal value="2" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-sleep-then-hibernate)">
+            <value>
+              <decimal value="3" />
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-battery-suspend-sleepmode_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(SuspendAndShutdown.SleepMode" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
   
   </policies>
 </policyDefinitions>
