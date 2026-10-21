@@ -569,7 +569,20 @@ Note: the "Low battery" mode turns on when the battery charge drops below the lo
 The "Block" option is necessary to prevent the user from changing this setting.
 
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
-      
+      <string id="kde-powerdevil-batterymanagement">Battery management</string>
+      <string id="kde-powerdevil-batterymanagement_help">This policy allows you to adjust the battery charge levels and the critical charge action.
+
+Low battery level: range of values from 1 to 99 (default 10). When the charge drops below this level, the "Low battery" mode is activated;
+
+Battery critical level: range of values from 1 to 99 (default 5);
+
+Critical charge action: "Do nothing", "Sleep", or "Hibernate";
+
+Peripheral battery low level: range of values from 1 to 99 (default 10).
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
       <string id="kde-powerdevil-act-none">Do nothing</string>
       <string id="kde-powerdevil-act-sleep">Sleep (suspend to RAM)</string>
       <string id="kde-powerdevil-act-hibernate">Hibernate</string>
@@ -876,7 +889,16 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
         <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_setter">Ignore lid closing when an external monitor is connected</checkBox>
         <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_blocker">Block</checkBox>
       </presentation>
-      
+      <presentation id="kde-powerdevil-batterymanagement-pr">
+        <decimalTextBox refId="kde-powerdevil-batterymanagement-lowlevel_setter" defaultValue="10">Low battery level (in percent):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-batterymanagement-lowlevel_blocker">Block</checkBox>
+        <decimalTextBox refId="kde-powerdevil-batterymanagement-criticallevel_setter" defaultValue="5">Critical battery level (in percent):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-batterymanagement-criticallevel_blocker">Block</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-batterymanagement-criticalaction_setter">Action on critical battery level:</dropdownList>
+        <checkBox refId="kde-powerdevil-batterymanagement-criticalaction_blocker">Block</checkBox>
+        <decimalTextBox refId="kde-powerdevil-batterymanagement-peripherallowlevel_setter" defaultValue="10">Peripheral battery low level (in percent):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-batterymanagement-peripherallowlevel_blocker">Block</checkBox>
+      </presentation>
 </presentationTable>
   </resources>
 </policyDefinitionResources>

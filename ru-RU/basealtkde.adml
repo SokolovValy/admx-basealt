@@ -569,7 +569,20 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
-      
+      <string id="kde-powerdevil-batterymanagement">Управление зарядом батареи</string>
+      <string id="kde-powerdevil-batterymanagement_help">Политика позволяет настраивать уровни заряда батареи и действие при критическом заряде.
+
+Уровень низкого заряда: диапазон значений от 1 до 99 (по умолчанию 10). Когда заряд падает ниже этого уровня, включается режим «При низком заряде»;
+
+Уровень критического заряда: диапазон значений от 1 до 99 (по умолчанию 5);
+
+Действие при критическом заряде: «Ничего не делать», «Ждущий режим» или «Спящий режим»;
+
+Уровень низкого заряда периферийных устройств: диапазон значений от 1 до 99 (по умолчанию 10).
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       <string id="kde-powerdevil-act-none">Ничего не делать</string>
       <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
       <string id="kde-powerdevil-act-hibernate">Спящий режим (гибернация)</string>
@@ -876,7 +889,16 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_setter">Игнорировать закрытие крышки при подключённом внешнем мониторе</checkBox>
         <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_blocker">Блокировать</checkBox>
       </presentation>
-      
+      <presentation id="kde-powerdevil-batterymanagement-pr">
+        <decimalTextBox refId="kde-powerdevil-batterymanagement-lowlevel_setter" defaultValue="10">Уровень низкого заряда батареи (в процентах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-batterymanagement-lowlevel_blocker">Блокировать</checkBox>
+        <decimalTextBox refId="kde-powerdevil-batterymanagement-criticallevel_setter" defaultValue="5">Уровень критического заряда батареи (в процентах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-batterymanagement-criticallevel_blocker">Блокировать</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-batterymanagement-criticalaction_setter">Действие при критическом заряде:</dropdownList>
+        <checkBox refId="kde-powerdevil-batterymanagement-criticalaction_blocker">Блокировать</checkBox>
+        <decimalTextBox refId="kde-powerdevil-batterymanagement-peripherallowlevel_setter" defaultValue="10">Уровень низкого заряда периферийных устройств (в процентах):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-batterymanagement-peripherallowlevel_blocker">Блокировать</checkBox>
+      </presentation>
 </presentationTable>
   </resources>
 </policyDefinitionResources>

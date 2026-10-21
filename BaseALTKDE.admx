@@ -1754,6 +1754,66 @@
           </boolean>
       </elements>
     </policy>
-  
+  <policy name="kde-powerdevil-batterymanagement" class="User" displayName="$(string.kde-powerdevil-batterymanagement)"
+    explainText="$(string.kde-powerdevil-batterymanagement_help)"
+    presentation="$(presentation.kde-powerdevil-batterymanagement-pr)"
+    key="Software\BaseALT\Policies\KDE\powerdevilrc\BatteryManagement">
+    <parentCategory ref="system:ALT_PowerManagement_KDE6" />
+    <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <decimal id="kde-powerdevil-batterymanagement-lowlevel_setter" valueName="BatteryLowLevel" minValue="1" maxValue="99"/>
+        <boolean id="kde-powerdevil-batterymanagement-lowlevel_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.BatteryManagement.BatteryLowLevel" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <decimal id="kde-powerdevil-batterymanagement-criticallevel_setter" valueName="BatteryCriticalLevel" minValue="1" maxValue="99"/>
+        <boolean id="kde-powerdevil-batterymanagement-criticallevel_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.BatteryManagement.BatteryCriticalLevel" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <enum id="kde-powerdevil-batterymanagement-criticalaction_setter" valueName="BatteryCriticalAction" required="true">
+          <item displayName="$(string.kde-powerdevil-act-none)">
+            <value>
+              <decimal value="0" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-sleep)">
+            <value>
+              <decimal value="1" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-hibernate)">
+            <value>
+              <decimal value="2" />
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-batterymanagement-criticalaction_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.BatteryManagement.BatteryCriticalAction" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <decimal id="kde-powerdevil-batterymanagement-peripherallowlevel_setter" valueName="PeripheralBatteryLowLevel" minValue="1" maxValue="99"/>
+        <boolean id="kde-powerdevil-batterymanagement-peripherallowlevel_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.BatteryManagement.PeripheralBatteryLowLevel" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
   </policies>
 </policyDefinitions>
