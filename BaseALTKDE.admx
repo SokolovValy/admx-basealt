@@ -905,6 +905,40 @@
           </boolean>
       </elements>
     </policy>
+  <policy name="kde-powerdevil-ac-brightness" class="User" displayName="$(string.kde-powerdevil-ac-brightness)"
+    explainText="$(string.kde-powerdevil-ac-brightness_help)"
+    presentation="$(presentation.kde-powerdevil-ac-brightness-pr)"
+    key="Software\BaseALT\Policies\KDE\powerdevilrc\AC)(Keyboard">
+    <parentCategory ref="system:ALT_PowerManagement_KDE6_AC" />
+    <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <decimal id="kde-powerdevil-ac-brightness-keyboardbrightness_setter" valueName="KeyboardBrightness" minValue="0" maxValue="100"/>
+        <boolean id="kde-powerdevil-ac-brightness-keyboardbrightness_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.AC)(Keyboard.KeyboardBrightness" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_setter" valueName="UseProfileSpecificKeyboardBrightness" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.AC)(Keyboard.UseProfileSpecificKeyboardBrightness" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
   
   </policies>
 </policyDefinitions>

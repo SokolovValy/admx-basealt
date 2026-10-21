@@ -380,6 +380,16 @@ Time is specified in seconds (the graphical settings display values in minutes),
 The "Block" option is necessary to prevent the user from changing this setting.
 
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
+      <string id="kde-powerdevil-ac-brightness">Keyboard backlight (AC power)</string>
+      <string id="kde-powerdevil-ac-brightness_help">This policy allows you to adjust the keyboard backlight brightness in mains power mode.
+
+Keyboard backlight brightness: range of values from 0 to 100;
+
+Use profile-specific brightness: enables or disables a separate brightness setting for this power supply mode.
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
       <string id="kde-powerdevil-profile">Power profile</string>
       <string id="kde-powerdevil-profile_help">This policy allows you to configure the power profile for each power supply scheme: AC power, battery power, and low battery power.
 
@@ -582,6 +592,12 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
         <checkBox refId="kde-powerdevil-ac-screen-turnoffdisplay-locked-timeout_blocker">Block</checkBox>
         <checkBox refId="kde-powerdevil-ac-screen-lockbeforeturnoff_setter">Lock the screen before turning off the display</checkBox>
         <checkBox refId="kde-powerdevil-ac-screen-lockbeforeturnoff_blocker">Block</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-ac-brightness-pr">
+        <decimalTextBox refId="kde-powerdevil-ac-brightness-keyboardbrightness_setter" defaultValue="100">Keyboard backlight brightness (in percent):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness_blocker">Block</checkBox>
+        <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_setter">Use profile-specific keyboard brightness</checkBox>
+        <checkBox refId="kde-powerdevil-ac-brightness-keyboardbrightness-useprofile_blocker">Block</checkBox>
       </presentation>
       <presentation id="kde-powerdevil-profile-pr">
           <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-ac-profile-powerprofile_setter">AC power:</dropdownList>
