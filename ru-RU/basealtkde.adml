@@ -410,6 +410,16 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
+      <string id="kde-powerdevil-ac-buttons">Кнопки питания и крышка (питание от сети)</string>
+      <string id="kde-powerdevil-ac-buttons_help">Политика позволяет настраивать действия кнопки питания и закрытия крышки ноутбука при режиме питания от сети.
+
+Действия при нажатии кнопки питания и закрытии крышки: «Ничего не делать», «Ждущий режим», «Спящий режим», «Выключение компьютера», «Диалог завершения сеанса», «Блокировка экрана», «Выключение экрана» или «Переключение экрана»;
+
+Игнорировать закрытие крышки при подключённом внешнем мониторе: если опция включена, выбранное действие при закрытии крышки не выполняется, пока подключён внешний монитор.
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       <string id="kde-powerdevil-profile">Профиль производительности</string>
       <string id="kde-powerdevil-profile_help">Политика позволяет настраивать профиль производительности для каждой схемы электропитания: питание от сети, питание от батареи и питание при низком заряде.
 
@@ -423,6 +433,11 @@ smb://computername/share/image.png — путь в формате Linux к из�
       <string id="kde-powerdevil-act-none">Ничего не делать</string>
       <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
       <string id="kde-powerdevil-act-hibernate">Спящий режим (гибернация)</string>
+      <string id="kde-powerdevil-act-shutdown">Выключение компьютера</string>
+      <string id="kde-powerdevil-act-logout">Диалог завершения сеанса</string>
+      <string id="kde-powerdevil-act-lockscreen">Заблокировать экран</string>
+      <string id="kde-powerdevil-act-turnoffscreen">Выключить экран</string>
+      <string id="kde-powerdevil-act-togglescreen">Переключить экран (вкл/выкл)</string>
       <string id="kde-powerdevil-sleep-ram">Ждущий режим (suspend to RAM)</string>
       <string id="kde-powerdevil-sleep-hybrid">Гибридный сон</string>
       <string id="kde-powerdevil-sleep-then-hibernate">Ждущий режим с переходом в спящий</string>
@@ -632,6 +647,14 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-ac-suspend-autosuspend-timeout_blocker">Блокировать</checkBox>
         <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-ac-suspend-sleepmode_setter">Способ приостановки сеанса:</dropdownList>
         <checkBox refId="kde-powerdevil-ac-suspend-sleepmode_blocker">Блокировать</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-ac-buttons-pr">
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-ac-buttons-powerbuttonaction_setter">Действие при нажатии кнопки питания:</dropdownList>
+        <checkBox refId="kde-powerdevil-ac-buttons-powerbuttonaction_blocker">Блокировать</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-ac-buttons-lidaction_setter">Действие при закрытии крышки ноутбука:</dropdownList>
+        <checkBox refId="kde-powerdevil-ac-buttons-lidaction_blocker">Блокировать</checkBox>
+        <checkBox refId="kde-powerdevil-ac-buttons-inhibitlid_setter">Игнорировать закрытие крышки при подключённом внешнем мониторе</checkBox>
+        <checkBox refId="kde-powerdevil-ac-buttons-inhibitlid_blocker">Блокировать</checkBox>
       </presentation>
       <presentation id="kde-powerdevil-profile-pr">
           <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-ac-profile-powerprofile_setter">Питание от сети:</dropdownList>
