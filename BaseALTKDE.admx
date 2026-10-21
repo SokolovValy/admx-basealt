@@ -1318,6 +1318,131 @@
           </boolean>
       </elements>
     </policy>
+  <policy name="kde-powerdevil-battery-buttons" class="User" displayName="$(string.kde-powerdevil-battery-buttons)"
+    explainText="$(string.kde-powerdevil-battery-buttons_help)"
+    presentation="$(presentation.kde-powerdevil-battery-buttons-pr)"
+    key="Software\BaseALT\Policies\KDE\powerdevilrc\Battery)(SuspendAndShutdown">
+    <parentCategory ref="system:ALT_PowerManagement_KDE6_Battery" />
+    <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <enum id="kde-powerdevil-battery-buttons-powerbuttonaction_setter" valueName="PowerButtonAction" required="true">
+          <item displayName="$(string.kde-powerdevil-act-none)">
+            <value>
+              <decimal value="0" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-sleep)">
+            <value>
+              <decimal value="1" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-hibernate)">
+            <value>
+              <decimal value="2" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-shutdown)">
+            <value>
+              <decimal value="8" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-logout)">
+            <value>
+              <decimal value="16" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-lockscreen)">
+            <value>
+              <decimal value="32" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-turnoffscreen)">
+            <value>
+              <decimal value="64" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-togglescreen)">
+            <value>
+              <decimal value="128" />
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-battery-buttons-powerbuttonaction_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(SuspendAndShutdown.PowerButtonAction" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <enum id="kde-powerdevil-battery-buttons-lidaction_setter" valueName="LidAction" required="true">
+          <item displayName="$(string.kde-powerdevil-act-none)">
+            <value>
+              <decimal value="0" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-sleep)">
+            <value>
+              <decimal value="1" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-hibernate)">
+            <value>
+              <decimal value="2" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-shutdown)">
+            <value>
+              <decimal value="8" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-logout)">
+            <value>
+              <decimal value="16" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-lockscreen)">
+            <value>
+              <decimal value="32" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-turnoffscreen)">
+            <value>
+              <decimal value="64" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-togglescreen)">
+            <value>
+              <decimal value="128" />
+            </value>
+          </item>
+        </enum>
+        <boolean id="kde-powerdevil-battery-buttons-lidaction_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(SuspendAndShutdown.LidAction" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-buttons-inhibitlid_setter" valueName="InhibitLidActionWhenExternalMonitorPresent" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-buttons-inhibitlid_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(SuspendAndShutdown.InhibitLidActionWhenExternalMonitorPresent" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
   
   </policies>
 </policyDefinitions>

@@ -485,6 +485,16 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
+      <string id="kde-powerdevil-battery-buttons">Кнопки питания и крышка (питание от батареи)</string>
+      <string id="kde-powerdevil-battery-buttons_help">Политика позволяет настраивать действия кнопки питания и закрытия крышки ноутбука при режиме питания от батареи.
+
+Действия при нажатии кнопки питания и закрытии крышки: «Ничего не делать», «Ждущий режим», «Спящий режим», «Выключение компьютера», «Диалог завершения сеанса», «Блокировка экрана», «Выключение экрана» или «Переключение экрана»;
+
+Игнорировать закрытие крышки при подключённом внешнем мониторе: если опция включена, выбранное действие при закрытии крышки не выполняется, пока подключён внешний монитор.
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       
       <string id="kde-powerdevil-act-none">Ничего не делать</string>
       <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
@@ -747,6 +757,14 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-battery-suspend-autosuspend-timeout_blocker">Блокировать</checkBox>
         <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-battery-suspend-sleepmode_setter">Способ приостановки сеанса:</dropdownList>
         <checkBox refId="kde-powerdevil-battery-suspend-sleepmode_blocker">Блокировать</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-battery-buttons-pr">
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-battery-buttons-powerbuttonaction_setter">Действие при нажатии кнопки питания:</dropdownList>
+        <checkBox refId="kde-powerdevil-battery-buttons-powerbuttonaction_blocker">Блокировать</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-battery-buttons-lidaction_setter">Действие при закрытии крышки ноутбука:</dropdownList>
+        <checkBox refId="kde-powerdevil-battery-buttons-lidaction_blocker">Блокировать</checkBox>
+        <checkBox refId="kde-powerdevil-battery-buttons-inhibitlid_setter">Игнорировать закрытие крышки при подключённом внешнем мониторе</checkBox>
+        <checkBox refId="kde-powerdevil-battery-buttons-inhibitlid_blocker">Блокировать</checkBox>
       </presentation>
       
 </presentationTable>
