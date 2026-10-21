@@ -557,6 +557,18 @@ Note: the "Low battery" mode turns on when the battery charge drops below the lo
 The "Block" option is necessary to prevent the user from changing this setting.
 
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
+      <string id="kde-powerdevil-lowbattery-buttons">Power buttons and lid (low battery)</string>
+      <string id="kde-powerdevil-lowbattery-buttons_help">This policy allows you to adjust the power button and laptop lid actions at low battery level.
+
+Power button press and lid close actions: "Do nothing", "Sleep", "Hibernate", "Shut down", "Prompt log-out dialog", "Lock screen", "Turn off screen", or "Toggle screen on/off";
+
+Ignore lid closing when an external monitor is connected: if enabled, the selected lid close action is not performed while an external monitor is connected.
+
+Note: the "Low battery" mode turns on when the battery charge drops below the low battery level (see the "Battery management" policy).
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
       
       <string id="kde-powerdevil-act-none">Do nothing</string>
       <string id="kde-powerdevil-act-sleep">Sleep (suspend to RAM)</string>
@@ -855,6 +867,14 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
         <checkBox refId="kde-powerdevil-lowbattery-suspend-autosuspend-timeout_blocker">Block</checkBox>
         <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-lowbattery-suspend-sleepmode_setter">Session suspend method:</dropdownList>
         <checkBox refId="kde-powerdevil-lowbattery-suspend-sleepmode_blocker">Block</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-lowbattery-buttons-pr">
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-lowbattery-buttons-powerbuttonaction_setter">Action on power button press:</dropdownList>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-powerbuttonaction_blocker">Block</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-lowbattery-buttons-lidaction_setter">Action when the laptop lid is closed:</dropdownList>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-lidaction_blocker">Block</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_setter">Ignore lid closing when an external monitor is connected</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_blocker">Block</checkBox>
       </presentation>
       
 </presentationTable>

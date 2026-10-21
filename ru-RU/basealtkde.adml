@@ -557,6 +557,18 @@ smb://computername/share/image.png — путь в формате Linux к из�
 Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
 
 Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
+      <string id="kde-powerdevil-lowbattery-buttons">Кнопки питания и крышка (питание при низком заряде)</string>
+      <string id="kde-powerdevil-lowbattery-buttons_help">Политика позволяет настраивать действия кнопки питания и закрытия крышки ноутбука при низком уровне заряда.
+
+Действия при нажатии кнопки питания и закрытии крышки: «Ничего не делать», «Ждущий режим», «Спящий режим», «Выключение компьютера», «Диалог завершения сеанса», «Блокировка экрана», «Выключение экрана» или «Переключение экрана»;
+
+Игнорировать закрытие крышки при подключённом внешнем мониторе: если опция включена, выбранное действие при закрытии крышки не выполняется, пока подключён внешний монитор.
+
+Примечание: режим «При низком заряде» включается, когда уровень заряда батареи становится ниже уровня низкого заряда (см. политику «Управление зарядом батареи»).
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+Примечание: Политика действует только в окружении KDE Plasma 6. В KDE Plasma 5 управление питанием настраивается другими политиками.</string>
       
       <string id="kde-powerdevil-act-none">Ничего не делать</string>
       <string id="kde-powerdevil-act-sleep">Ждущий режим (сон)</string>
@@ -855,6 +867,14 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <checkBox refId="kde-powerdevil-lowbattery-suspend-autosuspend-timeout_blocker">Блокировать</checkBox>
         <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-lowbattery-suspend-sleepmode_setter">Способ приостановки сеанса:</dropdownList>
         <checkBox refId="kde-powerdevil-lowbattery-suspend-sleepmode_blocker">Блокировать</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-lowbattery-buttons-pr">
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-lowbattery-buttons-powerbuttonaction_setter">Действие при нажатии кнопки питания:</dropdownList>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-powerbuttonaction_blocker">Блокировать</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-lowbattery-buttons-lidaction_setter">Действие при закрытии крышки ноутбука:</dropdownList>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-lidaction_blocker">Блокировать</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_setter">Игнорировать закрытие крышки при подключённом внешнем мониторе</checkBox>
+        <checkBox refId="kde-powerdevil-lowbattery-buttons-inhibitlid_blocker">Блокировать</checkBox>
       </presentation>
       
 </presentationTable>
