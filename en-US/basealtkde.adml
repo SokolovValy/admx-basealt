@@ -535,6 +535,28 @@ Note: the "Low battery" mode turns on when the battery charge drops below the lo
 The "Block" option is necessary to prevent the user from changing this setting.
 
 Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
+      <string id="kde-powerdevil-lowbattery-suspend">Session suspend (low battery)</string>
+      <string id="kde-powerdevil-lowbattery-suspend_help">This policy allows you to adjust the automatic session suspend at low battery level.
+
+Action on inactivity: "Do nothing", "Sleep", or "Hibernate";
+
+Time before the session is suspended: range of values from 1 to 86400 seconds;
+
+Session suspend method: "Sleep", "Hybrid suspend", or "Suspend, then hibernate".
+
+Time is specified in seconds (the graphical settings display values in minutes), for example:
+
+60 seconds — 1 minute;
+
+300 seconds — 5 minutes;
+
+600 seconds — 10 minutes.
+
+Note: the "Low battery" mode turns on when the battery charge drops below the low battery level (see the "Battery management" policy).
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, power management is configured by other policies.</string>
       
       <string id="kde-powerdevil-act-none">Do nothing</string>
       <string id="kde-powerdevil-act-sleep">Sleep (suspend to RAM)</string>
@@ -825,6 +847,14 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
         <checkBox refId="kde-powerdevil-lowbattery-brightness-keyboardbrightness_blocker">Block</checkBox>
         <checkBox refId="kde-powerdevil-lowbattery-brightness-keyboardbrightness-useprofile_setter">Use profile-specific keyboard brightness</checkBox>
         <checkBox refId="kde-powerdevil-lowbattery-brightness-keyboardbrightness-useprofile_blocker">Block</checkBox>
+      </presentation>
+      <presentation id="kde-powerdevil-lowbattery-suspend-pr">
+        <dropdownList noSort="true" defaultItem="1" refId="kde-powerdevil-lowbattery-suspend-autosuspendaction_setter">Action on inactivity (auto suspend):</dropdownList>
+        <checkBox refId="kde-powerdevil-lowbattery-suspend-autosuspendaction_blocker">Block</checkBox>
+        <decimalTextBox refId="kde-powerdevil-lowbattery-suspend-autosuspend-timeout_setter" defaultValue="600">Time until auto suspend (in seconds):</decimalTextBox>
+        <checkBox refId="kde-powerdevil-lowbattery-suspend-autosuspend-timeout_blocker">Block</checkBox>
+        <dropdownList noSort="true" defaultItem="0" refId="kde-powerdevil-lowbattery-suspend-sleepmode_setter">Session suspend method:</dropdownList>
+        <checkBox refId="kde-powerdevil-lowbattery-suspend-sleepmode_blocker">Block</checkBox>
       </presentation>
       
 </presentationTable>
