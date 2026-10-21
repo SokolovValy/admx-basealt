@@ -1132,6 +1132,90 @@
           </boolean>
       </elements>
     </policy>
+  <policy name="kde-powerdevil-battery-screen" class="User" displayName="$(string.kde-powerdevil-battery-screen)"
+    explainText="$(string.kde-powerdevil-battery-screen_help)"
+    presentation="$(presentation.kde-powerdevil-battery-screen-pr)"
+    key="Software\BaseALT\Policies\KDE\powerdevilrc\Battery)(Display">
+    <parentCategory ref="system:ALT_PowerManagement_KDE6_Battery" />
+    <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <boolean id="kde-powerdevil-battery-screen-dimdisplay_setter" valueName="DimDisplayWhenIdle" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-screen-dimdisplay_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Display.DimDisplayWhenIdle" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <decimal id="kde-powerdevil-battery-screen-dimdisplay-timeout_setter" valueName="DimDisplayIdleTimeoutSec" minValue="1" maxValue="86400"/>
+        <boolean id="kde-powerdevil-battery-screen-dimdisplay-timeout_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Display.DimDisplayIdleTimeoutSec" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-screen-turnoffdisplay_setter" valueName="TurnOffDisplayWhenIdle" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-screen-turnoffdisplay_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Display.TurnOffDisplayWhenIdle" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <decimal id="kde-powerdevil-battery-screen-turnoffdisplay-timeout_setter" valueName="TurnOffDisplayIdleTimeoutSec" minValue="1" maxValue="86400"/>
+        <boolean id="kde-powerdevil-battery-screen-turnoffdisplay-timeout_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Display.TurnOffDisplayIdleTimeoutSec" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <decimal id="kde-powerdevil-battery-screen-turnoffdisplay-locked-timeout_setter" valueName="TurnOffDisplayIdleTimeoutWhenLockedSec" minValue="1" maxValue="86400"/>
+        <boolean id="kde-powerdevil-battery-screen-turnoffdisplay-locked-timeout_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Display.TurnOffDisplayIdleTimeoutWhenLockedSec" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-screen-lockbeforeturnoff_setter" valueName="LockBeforeTurnOffDisplay" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+        <boolean id="kde-powerdevil-battery-screen-lockbeforeturnoff_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(Display.LockBeforeTurnOffDisplay" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
   
   </policies>
 </policyDefinitions>
