@@ -397,7 +397,7 @@ smb://computername/share/image.png — путь в формате Linux к из�
 
 Время до приостановки сеанса: диапазон значений от 1 до 86400 секунд;
 
-Способ приостановки сеанса: «Ждущий режим», «Гибридный режим» или «Ждущий, затем спящий режим».
+Способ приостановки сеанса: «Спящий режим», «Гибридный спящий режим» или «Спящий режим, а затем гибернация».
 
 Время задаётся в секундах (в графических настройках значения указываются в минутах), например:
 
@@ -472,7 +472,7 @@ smb://computername/share/image.png — путь в формате Linux к из�
 
 Время до приостановки сеанса: диапазон значений от 1 до 86400 секунд;
 
-Способ приостановки сеанса: «Ждущий режим», «Гибридный режим» или «Ждущий, затем спящий режим».
+Способ приостановки сеанса: «Спящий режим», «Гибридный спящий режим» или «Спящий режим, а затем гибернация».
 
 Время задаётся в секундах (в графических настройках значения указываются в минутах), например:
 
@@ -542,7 +542,7 @@ smb://computername/share/image.png — путь в формате Linux к из�
 
 Время до приостановки сеанса: диапазон значений от 1 до 86400 секунд;
 
-Способ приостановки сеанса: «Ждущий режим», «Гибридный режим» или «Ждущий, затем спящий режим».
+Способ приостановки сеанса: «Спящий режим», «Гибридный спящий режим» или «Спящий режим, а затем гибернация».
 
 Время задаётся в секундах (в графических настройках значения указываются в минутах), например:
 
@@ -591,9 +591,9 @@ smb://computername/share/image.png — путь в формате Linux к из�
       <string id="kde-powerdevil-act-lockscreen">Заблокировать экран</string>
       <string id="kde-powerdevil-act-turnoffscreen">Выключить экран</string>
       <string id="kde-powerdevil-act-togglescreen">Переключить экран (вкл/выкл)</string>
-      <string id="kde-powerdevil-sleep-ram">Ждущий режим (suspend to RAM)</string>
-      <string id="kde-powerdevil-sleep-hybrid">Гибридный сон</string>
-      <string id="kde-powerdevil-sleep-then-hibernate">Ждущий режим с переходом в спящий</string>
+      <string id="kde-powerdevil-sleep-ram">Спящий режим</string>
+      <string id="kde-powerdevil-sleep-hybrid">Гибридный спящий режим</string>
+      <string id="kde-powerdevil-sleep-then-hibernate">Спящий режим, а затем гибернация</string>
       <string id="kde-powerdevil-prof-powersaver">Экономия энергии (power-saver)</string>
       <string id="kde-powerdevil-prof-balanced">Баланс (balanced)</string>
       <string id="kde-powerdevil-prof-performance">Производительность (performance)</string>
