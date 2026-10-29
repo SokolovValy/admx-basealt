@@ -74,9 +74,9 @@
 
       <string id="ALT_Settings_KDE">Настройки KDE</string>
       <string id="ALT_Settings_KDE_Help">Настройки KDE.</string>
-      <string id="ALT_PowerManagement_KDE">Управление электропитанием</string>
+      <string id="ALT_PowerManagement_KDE">Управление электропитанием Plasma 5</string>
       <string id="ALT_PowerManagement_KDE_Help">Управление электропитанием.</string>
-      <string id="ALT_PowerManagement_KDE6">Настройки Электропитания KDE6</string>
+      <string id="ALT_PowerManagement_KDE6">Управление электропитанием Plasma 6</string>
       <string id="ALT_PowerManagement_KDE6_Help">Управление электропитанием рабочей среды KDE Plasma 6 (файл powerdevilrc).</string>
       <string id="ALT_PowerManagement_KDE6_AC">Питание от сети</string>
       <string id="ALT_PowerManagement_KDE6_AC_Help">Управление электропитанием рабочей среды KDE Plasma 6 в режиме питания от сети (файл powerdevilrc).</string>

@@ -74,9 +74,9 @@
 
       <string id="ALT_Settings_KDE">KDE settings</string>
       <string id="ALT_Settings_KDE_Help">KDE settings.</string>
-      <string id="ALT_PowerManagement_KDE">Power management</string>
+      <string id="ALT_PowerManagement_KDE">Plasma 5 Power Management</string>
       <string id="ALT_PowerManagement_KDE_Help">Power management.</string>
-      <string id="ALT_PowerManagement_KDE6">KDE6 Power Management Settings</string>
+      <string id="ALT_PowerManagement_KDE6">Plasma 6 Power Management</string>
       <string id="ALT_PowerManagement_KDE6_Help">Power management of the KDE Plasma 6 workspace (powerdevilrc file).</string>
       <string id="ALT_PowerManagement_KDE6_AC">AC power</string>
       <string id="ALT_PowerManagement_KDE6_AC_Help">Power management of the KDE Plasma 6 workspace in AC power mode (powerdevilrc file).</string>
