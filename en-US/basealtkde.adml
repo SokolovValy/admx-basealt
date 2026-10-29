@@ -393,7 +393,7 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
       <string id="kde-powerdevil-ac-suspend">Session suspend (AC power)</string>
       <string id="kde-powerdevil-ac-suspend_help">This policy allows you to adjust the automatic session suspend in mains power mode.
 
-Action on inactivity: "Do nothing", "Sleep", or "Hibernate";
+Action on inactivity: "Do nothing", "Sleep", "Hibernate", or "Shut down";
 
 Time before the session is suspended: range of values from 1 to 86400 seconds;
 
@@ -468,7 +468,7 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
       <string id="kde-powerdevil-battery-suspend">Session suspend (battery power)</string>
       <string id="kde-powerdevil-battery-suspend_help">This policy allows you to adjust the automatic session suspend in battery mode.
 
-Action on inactivity: "Do nothing", "Sleep", or "Hibernate";
+Action on inactivity: "Do nothing", "Sleep", "Hibernate", or "Shut down";
 
 Time before the session is suspended: range of values from 1 to 86400 seconds;
 
@@ -538,7 +538,7 @@ Note: This policy only works in the KDE Plasma 6 environment. In KDE Plasma 5, p
       <string id="kde-powerdevil-lowbattery-suspend">Session suspend (low battery)</string>
       <string id="kde-powerdevil-lowbattery-suspend_help">This policy allows you to adjust the automatic session suspend at low battery level.
 
-Action on inactivity: "Do nothing", "Sleep", or "Hibernate";
+Action on inactivity: "Do nothing", "Sleep", "Hibernate", or "Shut down";
 
 Time before the session is suspended: range of values from 1 to 86400 seconds;
 

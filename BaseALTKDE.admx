@@ -962,6 +962,11 @@
               <decimal value="2" />
             </value>
           </item>
+          <item displayName="$(string.kde-powerdevil-act-shutdown)">
+            <value>
+              <decimal value="8" />
+            </value>
+          </item>
         </enum>
         <boolean id="kde-powerdevil-ac-suspend-autosuspendaction_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.AC)(SuspendAndShutdown.AutoSuspendAction" >
           <trueValue>
@@ -1273,6 +1278,11 @@
               <decimal value="2" />
             </value>
           </item>
+          <item displayName="$(string.kde-powerdevil-act-shutdown)">
+            <value>
+              <decimal value="8" />
+            </value>
+          </item>
         </enum>
         <boolean id="kde-powerdevil-battery-suspend-autosuspendaction_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="powerdevilrc.Battery)(SuspendAndShutdown.AutoSuspendAction" >
           <trueValue>
@@ -1582,6 +1592,11 @@
           <item displayName="$(string.kde-powerdevil-act-hibernate)">
             <value>
               <decimal value="2" />
+            </value>
+          </item>
+          <item displayName="$(string.kde-powerdevil-act-shutdown)">
+            <value>
+              <decimal value="8" />
             </value>
           </item>
         </enum>
