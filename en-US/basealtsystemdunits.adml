@@ -9,211 +9,211 @@
       <string id="accounts-daemon_service">Accounts Service (accounts-daemon)</string>
       <string id="accounts-daemon_service_help">This policy determines whether the user account management service (accounts-daemon) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable accounts-daemon.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable accounts-daemon.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="acpid_service">ACPI Event Daemon</string>
       <string id="acpid_service_help">This policy determines whether the ACPI event handling service (acpid) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable acpid.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable acpid.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="ahttpd_service">Alterator Web frontend server</string>
       <string id="ahttpd_service_help">This policy determines whether the Alterator web interface service (ahttpd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable ahttpd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable ahttpd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="alteratord_service">Alterator backend</string>
       <string id="alteratord_service_help">This policy determines whether the Alterator backend service (alteratord) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable alteratord.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable alteratord.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="auditd_service">Security Auditing Service</string>
       <string id="auditd_service_help">This policy determines whether the security auditing service (auditd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable auditd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable auditd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="avahi-daemon_service">Avahi mDNS/DNS-SD Stack</string>
       <string id="avahi-daemon_service_help">This policy determines whether the Avahi service for discovering hosts and services using mDNS/DNS-SD is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable avahi-daemon.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable avahi-daemon.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="bind_service">DNS Server BIND</string>
       <string id="bind_service_help">This policy determines whether the BIND DNS server service is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable bind.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable bind.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="chronyd_service">Chronyd (NTP Service)</string>
       <string id="chronyd_service_help">This policy determines whether the time synchronization service (chronyd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable chronyd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable chronyd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="colord_service">Color Profile Management Service (colord)</string>
       <string id="colord_service_help">This policy determines whether the color profile management service (colord) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable colord.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable colord.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="consolesaver_service">Console Power Saving Service (consolesaver)</string>
       <string id="consolesaver_service_help">This policy determines whether the console power saving configuration service (consolesaver) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable consolesaver.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable consolesaver.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="cpufreq-simple_service">CPU Frequency Configuration Service (cpufreq-simple)</string>
       <string id="cpufreq-simple_service_help">This policy determines whether the service that loads kernel modules for CPU frequency scaling (cpufreq-simple) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable cpufreq-simple.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable cpufreq-simple.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="crond_service">Crond Service</string>
       <string id="crond_service_help">This policy determines whether the scheduled task execution service (Cron) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable crond.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable crond.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="dnsmasq_service">Service Dnsmasq</string>
       <string id="dnsmasq_service_help">This policy determines whether the dnsmasq service providing DHCP, caching DNS and TFTP for network boot is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable dnsmasq.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable dnsmasq.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="gpm_service">Console Mouse manager</string>
       <string id="gpm_service_help">This policy determines whether the console mouse support service (gpm) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable gpm.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable gpm.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="kmod-static-nodes_service">Static Device Node List Creation Service (kmod-static-nodes)</string>
       <string id="kmod-static-nodes_service_help">This policy determines whether the service that creates a list of static device nodes required by the current kernel (kmod-static-nodes) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable kmod-static-nodes.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable kmod-static-nodes.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="krb5kdc_service">Kerberos 5 KDC</string>
       <string id="krb5kdc_service_help">This policy determines whether the Kerberos 5 key distribution service (krb5kdc) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable krb5kdc.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable krb5kdc.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="lightdm_service">Graphical Display Manager (LightDM)</string>
       <string id="lightdm_service_help">This policy determines whether the graphical login service (LightDM) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable lightdm.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable lightdm.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="ModemManager_service">Modem Manager</string>
       <string id="ModemManager_service_help">This policy determines whether the modem management service (ModemManager) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable ModemManager.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable ModemManager.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="network_service">Network Connectivity Service</string>
       <string id="network_service_help">This policy determines whether the network connection service is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable network.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable network.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="NetworkManager-wait-online_service">Wait for Network Readiness at Boot (NetworkManager)</string>
       <string id="NetworkManager-wait-online_service_help">This policy determines whether the service that waits for network readiness (NetworkManager-wait-online) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable NetworkManager-wait-online.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable NetworkManager-wait-online.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="NetworkManager_service">NetworkManager Service</string>
       <string id="NetworkManager_service_help">This policy determines whether the network connection management service (NetworkManager) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable NetworkManager.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable NetworkManager.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
 
 WARNING! Turning off the Network Manager will make the network inoperable. You must manually start Network Manager to restore it.
       </string>
@@ -221,141 +221,141 @@ WARNING! Turning off the Network Manager will make the network inoperable. You m
       <string id="nmb_service">Samba NMB Service</string>
       <string id="nmb_service_help">This policy determines whether the Samba NMB service is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable nmb.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable nmb.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="nscd_service">Name Lookup Caching Service (nscd)</string>
       <string id="nscd_service_help">This policy determines whether the name lookup caching service (nscd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable nscd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable nscd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="nslcd_service">LDAP Client Service (nslcd)</string>
       <string id="nslcd_service_help">This policy determines whether the LDAP client service (nslcd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable nslcd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable nslcd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
      <string id="oddjobd_service">Privileged Operation Service (oddjobd)</string>
      <string id="oddjobd_service_help">This policy determines whether the service that performs privileged operations for unprivileged processes (oddjobd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable oddjobd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable oddjobd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="openct_service">Smart Card Reader Service (OpenCT)</string>
       <string id="openct_service_help">This policy determines whether the smart card reader support service (OpenCT) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable openct.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable openct.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="cups_service">CUPS Printing Service</string>
       <string id="cups_service_help">This policy determines whether the CUPS printing service is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable cups.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable cups.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="pcscd_service">PC/SC Smart Card Daemon</string>
       <string id="pcscd_service_help">This policy determines whether the PC/SC smart card service (pcscd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable pcscd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable pcscd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="polkit_service">Authorization Manager</string>
       <string id="polkit_service_help">This policy determines whether the authorization service (polkit) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable polkit.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable polkit.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="smb_service">Samba SMB Service</string>
       <string id="smb_service_help">This policy determines whether the Samba SMB service is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable smb.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable smb.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="sshd_service">Secure shell daemon (sshd)</string>
       <string id="sshd_service_help">This policy determines whether the OpenSSH server service (sshd) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable sshd.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable sshd.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="upower_service">Power Management Service (UPower)</string>
       <string id="upower_service_help">This policy determines whether the power management service (UPower) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable upower.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable upower.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
       <string id="winbind_service">Samba Winbind Service</string>
       <string id="winbind_service_help">This policy determines whether the Samba Winbind service is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable winbind.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable winbind.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
       </string>
 
        <string id="postfix_service">Postfix Mail Transport Agent</string>
        <string id="postfix_service_help">This policy determines whether the Postfix mail delivery service is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable postfix.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable postfix.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
        </string>
 
        <string id="rpcbind_service">RPC bind Service</string>
        <string id="rpcbind_service_help">This policy determines whether the service that maps RPC services to network addresses (rpcbind) is enabled.
 
-Not Configuration — Do not change unit systemd state
+Not configured — This policy does not change the service settings.
 
-Enabled — Turn the unit into enabled (execute the command systemctl enable rpcbind.service)
+Enabled — Unblock the service, enable it to start automatically and start it.
 
-Disabled — Turn the unit into off state (execute the command systemctl disable rpcbind.service)
+Disabled — Stop the service, disable its automatic startup and block it from starting.
        </string>
     </stringTable>
   </resources>
