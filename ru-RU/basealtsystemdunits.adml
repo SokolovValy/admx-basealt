@@ -7,7 +7,7 @@
   <resources>
     <stringTable>
       <string id="accounts-daemon_service">Служба учетных записей (accounts-daemon)</string>
-      <string id="accounts-daemon_service_help">Эта политика определяет, включен ли systemd юнит службы учетных записей (accounts-daemon)
+      <string id="accounts-daemon_service_help">Эта политика определяет, включена ли служба учётных записей (accounts-daemon).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -17,7 +17,7 @@
       </string>
 
       <string id="acpid_service">Служба события ACPI</string>
-      <string id="acpid_service_help">Эта политика определяет, включен ли systemd юнит системной службы событий ACPI
+      <string id="acpid_service_help">Эта политика определяет, включена ли служба обработки событий ACPI.
 Не сконфигурировано — не изменять системное состояние юнита
 
 Включено — перевести юнит во включенное состояние (выполнить команду systemctl enable acpid.service)
@@ -26,7 +26,7 @@
       </string>
 
       <string id="ahttpd_service">Сервер frontend веб-интерфейса Alterator</string>
-      <string id="ahttpd_service_help">Эта политика определяет, включен ли systemd юнит веб-сервера frontend WWW интерфейса Alterator
+      <string id="ahttpd_service_help">Эта политика определяет, включена ли служба веб-интерфейса Alterator.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -36,7 +36,7 @@
       </string>
 
       <string id="alteratord_service">Серверная часть Alterator</string>
-      <string id="alteratord_service_help">Эта политика определяет, включен ли systemd юнит внутреннего сервера Alterator
+      <string id="alteratord_service_help">Эта политика определяет, включена ли служба внутреннего сервера Alterator.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -46,7 +46,7 @@
       </string>
 
       <string id="auditd_service">Служба аудита безопасности</string>
-      <string id="auditd_service_help">Эта политика определяет, включен ли системный модуль службы аудита безопасности
+      <string id="auditd_service_help">Эта политика определяет, включена ли служба аудита безопасности.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -56,7 +56,7 @@
       </string>
 
       <string id="avahi-daemon_service">Avahi mDNS/DNS-SD</string>
-      <string id="avahi-daemon_service_help">Эта политика определяет, включен ли systemd юнит стека mDNS/DNS-SD Avahi
+      <string id="avahi-daemon_service_help">Эта политика определяет, включена ли служба mDNS/DNS-SD Avahi.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -66,7 +66,7 @@
       </string>
 
       <string id="bind_service">DNS-сервер BIND</string>
-      <string id="bind_service_help">Эта политика определяет, включен ли systemd юнит DNS-сервера (сервиса) BIND (Berkeley Internet Name Domain)
+      <string id="bind_service_help">Эта политика определяет, включена ли служба DNS-сервера BIND (Berkeley Internet Name Domain).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -76,7 +76,7 @@
       </string>
 
       <string id="chronyd_service">Chronyd (служба NTP)</string>
-      <string id="chronyd_service_help">Эта политика определяет, включен ли systemd юнит NTP клиента/сервера Chronyd
+      <string id="chronyd_service_help">Эта политика определяет, включена ли служба синхронизации времени chronyd.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -85,8 +85,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable chronyd.service)
       </string>
 
-      <string id="colord_service">Сервис colord</string>
-      <string id="colord_service_help">Эта политика определяет, включен ли systemd юнит colord (cервис для управления, установки и создания цветовых профилей)
+      <string id="colord_service">Служба управления цветовыми профилями (colord)</string>
+      <string id="colord_service_help">Эта политика определяет, включена ли служба управления цветовыми профилями colord.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -95,8 +95,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable colord.service)
       </string>
 
-      <string id="consolesaver_service">Сервис Сonsolesaver SYSV</string>
-      <string id="consolesaver_service_help">Эта политика определяет, включен ли systemd юнит Сonsolesaver (SYSV: этот пакет загружает конфигурацию энергосбережения консоли)
+      <string id="consolesaver_service">Служба энергосбережения консоли (consolesaver)</string>
+      <string id="consolesaver_service_help">Эта политика определяет, включена ли служба consolesaver, загружающая настройки энергосбережения консоли.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -105,8 +105,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable consolesaver.service)
       </string>
 
-      <string id="cpufreq-simple_service">Cpufreq-simple сервис</string>
-      <string id="cpufreq-simple_service_help">Эта политика определяет, включен ли systemd юнит службы Cpufreq-simple (загружает модули ядра, необходимые для масштабирования cpufreq)
+      <string id="cpufreq-simple_service">Служба настройки частоты процессора (cpufreq-simple)</string>
+      <string id="cpufreq-simple_service_help">Эта политика определяет, включена ли служба cpufreq-simple, загружающая модули ядра для управления частотой процессора.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -116,7 +116,7 @@
       </string>
 
       <string id="crond_service">Служба Crond</string>
-      <string id="crond_service_help">Эта политика определяет, включен ли systemd юнит службы Cron
+      <string id="crond_service_help">Эта политика определяет, включена ли служба планировщика заданий Cron.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -126,7 +126,7 @@
       </string>
 
       <string id="dnsmasq_service">Служба Dnsmasq</string>
-      <string id="dnsmasq_service_help">Эта политика определяет, включен ли systemd юнит Службы Dnsmasq (облегченный DHCP и кэширующий DNS-сервер, а также TFTP-сервер для поддержки загрузки по сети)
+      <string id="dnsmasq_service_help">Эта политика определяет, включена ли служба Dnsmasq (DHCP, кэширующий DNS и TFTP для загрузки по сети).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -136,7 +136,7 @@
       </string>
 
       <string id="gpm_service">Менеджер мыши в консоли</string>
-      <string id="gpm_service_help">Эта политика определяет, включен ли sytemd юнит диспетчера мыши консоли
+      <string id="gpm_service_help">Эта политика определяет, включена ли служба поддержки мыши в консоли (gpm).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -145,8 +145,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable gpm.service)
       </string>
 
-      <string id="kmod-static-nodes_service">Системный модуль kmod-static-nodes</string>
-      <string id="kmod-static-nodes_service_help">Эта политика определяет, включен ли systemd юнит kmod-static-nodes (создает список необходимых статических узлов устройства для текущего ядра)
+      <string id="kmod-static-nodes_service">Служба создания списка статических узлов устройств (kmod-static-nodes)</string>
+      <string id="kmod-static-nodes_service_help">Эта политика определяет, включена ли служба kmod-static-nodes, создающая список статических узлов устройств для текущего ядра.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -156,7 +156,7 @@
       </string>
 
       <string id="krb5kdc_service">Kerberos 5 KDC</string>
-      <string id="krb5kdc_service_help">Эта политика определяет, включен ли systemd юнит Kerberos 5 KDC
+      <string id="krb5kdc_service_help">Эта политика определяет, включена ли служба центра распространения ключей Kerberos 5 (KDC).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -166,7 +166,7 @@
       </string>
 
       <string id="lightdm_service">Графический менеджер входа в систему (lightdm)</string>
-      <string id="lightdm_service_help">Эта политика определяет, включен ли systemd юнит lightdm
+      <string id="lightdm_service_help">Эта политика определяет, включена ли служба графического входа в систему LightDM.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -176,7 +176,7 @@
       </string>
 
       <string id="ModemManager_service">Менеджер модема</string>
-      <string id="ModemManager_service_help">Эта политика определяет, включен ли systemd юнит диспетчера модемов
+      <string id="ModemManager_service_help">Эта политика определяет, включена ли служба управления модемами ModemManager.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -186,7 +186,7 @@
       </string>
 
       <string id="network_service">Служба сетевых подключений</string>
-      <string id="network_service_help">Эта политика определяет, включен ли systemd юнит службы сетевых подключений
+      <string id="network_service_help">Эта политика определяет, включена ли служба сетевых подключений.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -196,7 +196,7 @@
       </string>
 
       <string id="NetworkManager-wait-online_service">Ожидание Network Manager'ом сети при загрузке</string>
-      <string id="NetworkManager-wait-online_service_help">Эта политика определяет, включен ли systemd юнит «Network Manager Wait Online»
+      <string id="NetworkManager-wait-online_service_help">Эта политика определяет, включена ли служба ожидания готовности сети NetworkManager-wait-online.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -208,7 +208,7 @@
       </string>
 
       <string id="NetworkManager_service">Служба Network Manager</string>
-      <string id="NetworkManager_service_help">Эта политика определяет, включен ли systemd юнит Network Manager
+      <string id="NetworkManager_service_help">Эта политика определяет, включена ли служба управления сетевыми подключениями NetworkManager.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -217,8 +217,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable NetworkManager.service)
       </string>
 
-      <string id="nmb_service">Samba NMB Сервис</string>
-      <string id="nmb_service_help">Эта политика определяет, включен ли systemd юнит сервиса Samba NMB
+      <string id="nmb_service">Служба Samba NMB</string>
+      <string id="nmb_service_help">Эта политика определяет, включена ли служба Samba NMB.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -227,8 +227,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable nmb.service)
       </string>
 
-      <string id="nscd_service">Сервис кэширования службы имен (nscd)</string>
-      <string id="nscd_service_help">Эта политика определяет, включен ли systemd юнит сервиса кэширования службы имен
+      <string id="nscd_service">Служба кэширования имён (nscd)</string>
+      <string id="nscd_service_help">Эта политика определяет, включена ли служба кэширования имён (nscd).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -237,8 +237,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable nscd.service)
       </string>
 
-      <string id="nslcd_service">Сервис службы именования LDAP-клиента (nslcd)</string>
-      <string id="nslcd_service_help">Эта политика определяет, включен ли systemd юнит сервиса служб именования клиента LDAP
+      <string id="nslcd_service">Служба LDAP-клиента (nslcd)</string>
+      <string id="nslcd_service_help">Эта политика определяет, включена ли служба LDAP-клиента (nslcd).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -247,8 +247,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable nslcd.service)
       </string>
 
-      <string id="oddjobd_service">Системный модуль oddjobd</string>
-      <string id="oddjobd_service_help">Эта политика определяет, включен ли systemd юнит oddjobd (используется для запуска привилегированных операций для непривилегированных процессов)
+      <string id="oddjobd_service">Служба выполнения привилегированных операций (oddjobd)</string>
+      <string id="oddjobd_service_help">Эта политика определяет, включена ли служба oddjobd, выполняющая привилегированные операции по запросам непривилегированных процессов.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -258,7 +258,7 @@
       </string>
 
       <string id="openct_service">SYSV: интерфейс терминала смарт-карт</string>
-      <string id="openct_service_help">Эта политика определяет, включен ли systemd юнит Openct (SYSV: терминал смарт-карт)
+      <string id="openct_service_help">Эта политика определяет, включена ли служба поддержки считывателей смарт-карт OpenCT.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -278,7 +278,7 @@
       </string>
 
       <string id="pcscd_service">Служба PC/SC Smart Card</string>
-      <string id="pcscd_service_help">Эта политика определяет, включен ли systemd юнит службы поддержки PC/SC Smart Card
+      <string id="pcscd_service_help">Эта политика определяет, включена ли служба поддержки смарт-карт PC/SC.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -288,7 +288,7 @@
       </string>
 
       <string id="polkit_service">Диспетчер авторизации (polkit)</string>
-      <string id="polkit_service_help">Эта политика определяет, включен ли systemd юнит диспетчера авторизации (polkit)
+      <string id="polkit_service_help">Эта политика определяет, включена ли служба авторизации polkit.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -297,8 +297,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable polkit.service)
       </string>
 
-      <string id="smb_service">Samba SMB Сервис</string>
-      <string id="smb_service_help">Эта политика определяет, включен ли systemd юнит сервис Samba SMB
+      <string id="smb_service">Служба Samba SMB</string>
+      <string id="smb_service_help">Эта политика определяет, включена ли служба Samba SMB.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -308,7 +308,7 @@
       </string>
 
       <string id="sshd_service">Служба защищённого управления (sshd)</string>
-      <string id="sshd_service_help">Эта политика определяет, включен ли systemd юнит демона сервера OpenSSH
+      <string id="sshd_service_help">Эта политика определяет, включена ли служба сервера OpenSSH.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -317,8 +317,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable sshd.service)
       </string>
 
-       <string id="upower_service">Демон Upower</string>
-       <string id="upower_service_help">Эта политика определяет, включен ли systemd юнит Daemon Upower (управление питанием)
+       <string id="upower_service">Служба управления питанием (UPower)</string>
+       <string id="upower_service_help">Эта политика определяет, включена ли служба управления питанием UPower.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -327,8 +327,8 @@
 Отключено — перевести юнит в состояние «выключено» (выполнить команду systemctl disable upower.service)
        </string>
 
-       <string id="winbind_service">Samba Winbind Сервис</string>
-       <string id="winbind_service_help">Эта политика определяет, включен ли systemd юнит Samba Winbind
+       <string id="winbind_service">Служба Samba Winbind</string>
+       <string id="winbind_service_help">Эта политика определяет, включена ли служба Samba Winbind.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -338,7 +338,7 @@
        </string>
 
        <string id="postfix_service">Агент передачи почты Postfix</string>
-       <string id="postfix_service_help">Эта политика определяет, включен ли systemd юнит агента передачи почты Postfix
+       <string id="postfix_service_help">Эта политика определяет, включена ли служба передачи почты Postfix.
 
 Не сконфигурировано — не изменять системное состояние юнита
 
@@ -348,7 +348,7 @@
        </string>
 
        <string id="rpcbind_service">Отображение адресов и номеров RPC</string>
-       <string id="rpcbind_service_help">Эта политика определяет, включен ли systemd юнит RPC bind
+       <string id="rpcbind_service_help">Эта политика определяет, включена ли служба сопоставления номеров программ RPC с сетевыми адресами (rpcbind).
 
 Не сконфигурировано — не изменять системное состояние юнита
 
