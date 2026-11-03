@@ -268,8 +268,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable ope
 Disabled — Turn the unit into off state (execute the command systemctl disable openct.service)
       </string>
 
-      <string id="cups_service">CUPS Scheduler</string>
-      <string id="cups_service_help">This policy determines whether the systemd unit of the Service CUPS (Scheduler) is enabled
+      <string id="cups_service">CUPS Printing Service</string>
+      <string id="cups_service_help">This policy determines whether the CUPS printing service is enabled.
 
 Not Configuration — Do not change unit systemd state
 
