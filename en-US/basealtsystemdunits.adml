@@ -7,7 +7,7 @@
   <resources>
     <stringTable>
       <string id="accounts-daemon_service">Accounts Service (accounts-daemon)</string>
-      <string id="accounts-daemon_service_help">This policy determines whether the systemd unit of the Accounts Service (accounts-daemon)  is enabled
+      <string id="accounts-daemon_service_help">This policy determines whether the user account management service (accounts-daemon) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -17,7 +17,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="acpid_service">ACPI Event Daemon</string>
-      <string id="acpid_service_help">This policy determines whether the systemd unit of the ACPI Event Daemon is enabled
+      <string id="acpid_service_help">This policy determines whether the ACPI event handling service (acpid) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -27,7 +27,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="ahttpd_service">Alterator Web frontend server</string>
-      <string id="ahttpd_service_help">This policy determines whether the systemd unit of the Alterator WWW (Web) frontend server is enabled
+      <string id="ahttpd_service_help">This policy determines whether the Alterator web interface service (ahttpd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -37,7 +37,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="alteratord_service">Alterator backend</string>
-      <string id="alteratord_service_help">This policy determines whether the systemd unit of the Alterator backend server is enabled
+      <string id="alteratord_service_help">This policy determines whether the Alterator backend service (alteratord) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -47,7 +47,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="auditd_service">Security Auditing Service</string>
-      <string id="auditd_service_help">This policy determines whether the systemd unit of the Security Auditing Service is enabled
+      <string id="auditd_service_help">This policy determines whether the security auditing service (auditd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -57,7 +57,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="avahi-daemon_service">Avahi mDNS/DNS-SD Stack</string>
-      <string id="avahi-daemon_service_help">This policy determines whether the systemd unit of the Avahi mDNS/DNS-SD Stack is enabled
+      <string id="avahi-daemon_service_help">This policy determines whether the Avahi service for discovering hosts and services using mDNS/DNS-SD is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -67,7 +67,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="bind_service">DNS Server BIND</string>
-      <string id="bind_service_help">This policy determines whether the systemd unit of the DNS server BIND (Berkeley Internet Name Domain) is enabled
+      <string id="bind_service_help">This policy determines whether the BIND DNS server service is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -77,7 +77,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="chronyd_service">Chronyd (NTP Service)</string>
-      <string id="chronyd_service_help">This policy determines whether the systemd unit of the NTP client/server Chronyd is enabled
+      <string id="chronyd_service_help">This policy determines whether the time synchronization service (chronyd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -86,8 +86,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable chr
 Disabled — Turn the unit into off state (execute the command systemctl disable chronyd.service)
       </string>
 
-      <string id="colord_service">Service colord</string>
-      <string id="colord_service_help">This policy determines whether the systemd unit of the Service for manage, Install and generate color profiles is enabled
+      <string id="colord_service">Color Profile Management Service (colord)</string>
+      <string id="colord_service_help">This policy determines whether the color profile management service (colord) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -96,8 +96,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable col
 Disabled — Turn the unit into off state (execute the command systemctl disable colord.service)
       </string>
 
-      <string id="consolesaver_service">Сonsolesaver Service SYSV</string>
-      <string id="consolesaver_service_help">This policy determines whether the systemd unit of the Сonsolesaver (SYSV: This package loads console powersaver configuration) is enabled
+      <string id="consolesaver_service">Console Power Saving Service (consolesaver)</string>
+      <string id="consolesaver_service_help">This policy determines whether the console power saving configuration service (consolesaver) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -106,8 +106,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable con
 Disabled — Turn the unit into off state (execute the command systemctl disable consolesaver.service)
       </string>
 
-      <string id="cpufreq-simple_service">Cpufreq-simple service</string>
-      <string id="cpufreq-simple_service_help">This policy determines whether the systemd unit of the Cpufreq-simple service (loads kernel modules needed to scale cpufreq) is enabled
+      <string id="cpufreq-simple_service">CPU Frequency Configuration Service (cpufreq-simple)</string>
+      <string id="cpufreq-simple_service_help">This policy determines whether the service that loads kernel modules for CPU frequency scaling (cpufreq-simple) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -117,7 +117,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="crond_service">Crond Service</string>
-      <string id="crond_service_help">This policy determines whether the systemd unit of the Cron Demon is enabled
+      <string id="crond_service_help">This policy determines whether the scheduled task execution service (Cron) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -127,7 +127,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="dnsmasq_service">Service Dnsmasq</string>
-      <string id="dnsmasq_service_help">This policy determines whether the systemd unit of the Service Dnsmasq (lightweight DHCP and caching DNS server, as well as TFTP server to support netboot) is enabled
+      <string id="dnsmasq_service_help">This policy determines whether the dnsmasq service providing DHCP, caching DNS and TFTP for network boot is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -137,7 +137,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="gpm_service">Console Mouse manager</string>
-      <string id="gpm_service_help">This policy determines whether the systemd unit of the Console Mouse manager is enabled
+      <string id="gpm_service_help">This policy determines whether the console mouse support service (gpm) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -146,8 +146,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable gpm
 Disabled — Turn the unit into off state (execute the command systemctl disable gpm.service)
       </string>
 
-      <string id="kmod-static-nodes_service">Systemd Unit kmod-static-nodes</string>
-      <string id="kmod-static-nodes_service_help">This policy determines whether the systemd unit of the Systemd Unit kmod-static-nodes (сreates a list of required static device nodes for the current kernel) is enabled
+      <string id="kmod-static-nodes_service">Static Device Node List Creation Service (kmod-static-nodes)</string>
+      <string id="kmod-static-nodes_service_help">This policy determines whether the service that creates a list of static device nodes required by the current kernel (kmod-static-nodes) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -157,7 +157,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="krb5kdc_service">Kerberos 5 KDC</string>
-      <string id="krb5kdc_service_help">This policy determines whether the systemd unit of the systemd unit of the Kerberos 5 KDC is enabled
+      <string id="krb5kdc_service_help">This policy determines whether the Kerberos 5 key distribution service (krb5kdc) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -166,8 +166,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable krb
 Disabled — Turn the unit into off state (execute the command systemctl disable krb5kdc.service)
       </string>
 
-      <string id="lightdm_service">Graphical display manager (lihgtdm)</string>
-      <string id="lightdm_service_help">This policy determines whether the systemd unit of the lightdm is enabled
+      <string id="lightdm_service">Graphical Display Manager (LightDM)</string>
+      <string id="lightdm_service_help">This policy determines whether the graphical login service (LightDM) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -177,7 +177,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="ModemManager_service">Modem Manager</string>
-      <string id="ModemManager_service_help">This policy determines whether the systemd unit of the Modem Manager is enabled
+      <string id="ModemManager_service_help">This policy determines whether the modem management service (ModemManager) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -187,7 +187,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="network_service">Network Connectivity Service</string>
-      <string id="network_service_help">This policy determines whether the systemd unit of the Network Connectivity Service is enabled
+      <string id="network_service_help">This policy determines whether the network connection service is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -196,8 +196,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable net
 Disabled — Turn the unit into off state (execute the command systemctl disable network.service)
       </string>
 
-      <string id="NetworkManager-wait-online_service">Network manager waiting for network on boot</string>
-      <string id="NetworkManager-wait-online_service_help">This policy determines whether the systemd unit of the Network Manager Wait Online is enabled
+      <string id="NetworkManager-wait-online_service">Wait for Network Readiness at Boot (NetworkManager)</string>
+      <string id="NetworkManager-wait-online_service_help">This policy determines whether the service that waits for network readiness (NetworkManager-wait-online) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -206,8 +206,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable Net
 Disabled — Turn the unit into off state (execute the command systemctl disable NetworkManager-wait-online.service)
       </string>
 
-      <string id="NetworkManager_service">Network Manager service</string>
-      <string id="NetworkManager_service_help">This policy determines whether the systemd unit of the Network Manager is enabled
+      <string id="NetworkManager_service">NetworkManager Service</string>
+      <string id="NetworkManager_service_help">This policy determines whether the network connection management service (NetworkManager) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -218,8 +218,8 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
 WARNING! Turning off the Network Manager will make the network inoperable. You must manually start Network Manager to restore it.
       </string>
 
-      <string id="nmb_service">Samba NMB Daemon</string>
-      <string id="nmb_service_help">This policy determines whether the systemd unit of the Samba NMB Daemon is enabled
+      <string id="nmb_service">Samba NMB Service</string>
+      <string id="nmb_service_help">This policy determines whether the Samba NMB service is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -228,8 +228,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable nmb
 Disabled — Turn the unit into off state (execute the command systemctl disable nmb.service)
       </string>
 
-      <string id="nscd_service">Name Service Cache Daemon</string>
-      <string id="nscd_service_help">This policy determines whether the systemd unit of the Name Service Cache Daemon is enabled
+      <string id="nscd_service">Name Lookup Caching Service (nscd)</string>
+      <string id="nscd_service_help">This policy determines whether the name lookup caching service (nscd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -238,8 +238,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable nsc
 Disabled — Turn the unit into off state (execute the command systemctl disable nscd.service)
       </string>
 
-      <string id="nslcd_service">Naming services LDAP client daemon</string>
-      <string id="nslcd_service_help">This policy determines whether the systemd unit of the Naming services LDAP client daemon is enabled
+      <string id="nslcd_service">LDAP Client Service (nslcd)</string>
+      <string id="nslcd_service_help">This policy determines whether the LDAP client service (nslcd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -248,8 +248,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable nsl
 Disabled — Turn the unit into off state (execute the command systemctl disable nslcd.service)
       </string>
 
-     <string id="oddjobd_service">System module oddjobd</string>
-     <string id="oddjobd_service_help">This policy determines whether the systemd unit of the oddjobd (used for run privileged operations for unprivileged processes) is enabled
+     <string id="oddjobd_service">Privileged Operation Service (oddjobd)</string>
+     <string id="oddjobd_service_help">This policy determines whether the service that performs privileged operations for unprivileged processes (oddjobd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -258,8 +258,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable odd
 Disabled — Turn the unit into off state (execute the command systemctl disable oddjobd.service)
       </string>
 
-      <string id="openct_service">SYSV: Smartcard Terminal Tnterface</string>
-      <string id="openct_service_help">This policy determines whether the systemd unit of the Openct (SYSV: Smartcard Terminal Tnterface) is enabled
+      <string id="openct_service">Smart Card Reader Service (OpenCT)</string>
+      <string id="openct_service_help">This policy determines whether the smart card reader support service (OpenCT) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -279,7 +279,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="pcscd_service">PC/SC Smart Card Daemon</string>
-      <string id="pcscd_service_help">This policy determines whether the systemd unit of the PC/SC Smart Card Daemon is enabled
+      <string id="pcscd_service_help">This policy determines whether the PC/SC smart card service (pcscd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -289,7 +289,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="polkit_service">Authorization Manager</string>
-      <string id="polkit_service_help">This policy determines whether the systemd unit of the Authorization Manager (polkit) is enabled
+      <string id="polkit_service_help">This policy determines whether the authorization service (polkit) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -298,8 +298,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable pol
 Disabled — Turn the unit into off state (execute the command systemctl disable polkit.service)
       </string>
 
-      <string id="smb_service">Samba SMB Daemon</string>
-      <string id="smb_service_help">This policy determines whether the systemd unit of the Samba SMB Daemon is enabled
+      <string id="smb_service">Samba SMB Service</string>
+      <string id="smb_service_help">This policy determines whether the Samba SMB service is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -309,7 +309,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
       <string id="sshd_service">Secure shell daemon (sshd)</string>
-      <string id="sshd_service_help">This policy determines whether the systemd unit of the OpenSSH server daemon is enabled
+      <string id="sshd_service_help">This policy determines whether the OpenSSH server service (sshd) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -318,8 +318,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable ssh
 Disabled — Turn the unit into off state (execute the command systemctl disable sshd.service)
       </string>
 
-      <string id="upower_service">Daemon Upower</string>
-      <string id="upower_service_help">This policy determines whether the systemd unit of the Daemon Upower (power management) is enabled
+      <string id="upower_service">Power Management Service (UPower)</string>
+      <string id="upower_service_help">This policy determines whether the power management service (UPower) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -328,8 +328,8 @@ Enabled — Turn the unit into enabled (execute the command systemctl enable upo
 Disabled — Turn the unit into off state (execute the command systemctl disable upower.service)
       </string>
 
-      <string id="winbind_service">Samba Winbind Daemon</string>
-      <string id="winbind_service_help">This policy determines whether the systemd unit of the Samba Winbind Daemon is enabled
+      <string id="winbind_service">Samba Winbind Service</string>
+      <string id="winbind_service_help">This policy determines whether the Samba Winbind service is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -339,7 +339,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
       </string>
 
        <string id="postfix_service">Postfix Mail Transport Agent</string>
-       <string id="postfix_service_help">This policy determines whether the systemd unit of the Postfix Mail Transport Agent is enabled
+       <string id="postfix_service_help">This policy determines whether the Postfix mail delivery service is enabled.
 
 Not Configuration — Do not change unit systemd state
 
@@ -349,7 +349,7 @@ Disabled — Turn the unit into off state (execute the command systemctl disable
        </string>
 
        <string id="rpcbind_service">RPC bind Service</string>
-       <string id="rpcbind_service_help">This policy determines whether the systemd unit RPC bind Service is enabled
+       <string id="rpcbind_service_help">This policy determines whether the service that maps RPC services to network addresses (rpcbind) is enabled.
 
 Not Configuration — Do not change unit systemd state
 
