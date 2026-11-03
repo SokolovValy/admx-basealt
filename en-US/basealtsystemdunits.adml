@@ -204,6 +204,8 @@ Not configured — This policy does not change the service settings.
 Enabled — Unblock the service, enable it to start automatically and start it.
 
 Disabled — Stop the service, disable its automatic startup and block it from starting.
+
+Note: Disabling this service does not disable NetworkManager, but removes the wait for network readiness at boot. This may affect the startup of services that require a ready network connection.
       </string>
 
       <string id="NetworkManager_service">NetworkManager Service</string>
@@ -215,7 +217,7 @@ Enabled — Unblock the service, enable it to start automatically and start it.
 
 Disabled — Stop the service, disable its automatic startup and block it from starting.
 
-WARNING! Turning off the Network Manager will make the network inoperable. You must manually start Network Manager to restore it.
+Note: Disabling this service will leave the computer without network connectivity if its network connections are managed by NetworkManager. Remote access to the computer may also be lost.
       </string>
 
       <string id="nmb_service">Samba NMB Service</string>
