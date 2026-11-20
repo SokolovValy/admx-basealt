@@ -8,6 +8,14 @@
     <stringTable>
       <string id="ALT_GroupPolicies">Group Policies</string>
       <string id="ALT_GroupPolicies_Help">Group Policy settings.</string>
+      <string id="GPOBranchFilter">Apply this GPO on selected ALT branches</string>
+      <string id="GPOBranchFilter_Help">When enabled, this part of the GPO is
+applied only on the specified ALT branches. Enter one branch per row, for
+example p9, p10, p11 or sisyphus. At least one branch is required.
+
+Configure this setting separately for Computer and User Configuration.
+When disabled or not configured, there is no branch restriction.
+Requires a gpupdate version that supports the branch filter.</string>
 
       <string id="ALT_GPUpdateAppliers">GPUpdate Mechanisms</string>
       <string id="ALT_GPUpdateAppliers_Help">Group Policy update appliers settings.</string>
@@ -389,6 +397,9 @@ Requires gpupdate 0.16.4 or later and the control parameter management mechanism
       <string id="UserPolicyMode_Replace">Replace</string>
     </stringTable>
     <presentationTable>
+      <presentation id="GPOBranchFilter">
+        <listBox refId="AllowedBranches">Allowed ALT branches:</listBox>
+      </presentation>
       <presentation id="GpupdateFilescopyApplier">
         <listBox refId="MarkerUsagePathList">List of copy paths:</listBox>
         <listBox refId="ExtensionMarkerList">List of file suffixes:</listBox>
