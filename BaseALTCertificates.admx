@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitions revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <policyNamespaces>
+    <target prefix="certificates" namespace="BaseALT.Policies.Certificates" />
+    <using prefix="system" namespace="BaseALT.Policies.System" />
+  </policyNamespaces>
+  <resources minRequiredRevision="1.0" />
+  <categories>
+    <category name="ALT_Certificates" displayName="$(string.ALT_Certificates)">
+      <parentCategory ref="system:ALT_System" />
+    </category>
+  </categories>
+  <policies>
+    <policy name="TrustedCA" class="Machine" displayName="$(string.TrustedCA)"
+            explainText="$(string.TrustedCA_Help)" presentation="$(presentation.TrustedCA)"
+            key="Software\BaseALT\Policies\Certificates\TrustedCA">
+      <parentCategory ref="ALT_Certificates" />
+      <supportedOn ref="system:SUPPORTED_AltP11" />
+      <elements>
+        <list id="Anchors" key="Software\BaseALT\Policies\Certificates\TrustedCA"
+              explicitValue="true" additive="true" />
+      </elements>
+    </policy>
+  </policies>
+</policyDefinitions>

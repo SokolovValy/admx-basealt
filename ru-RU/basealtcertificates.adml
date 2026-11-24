@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitionResources revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <displayName>Политика системного доверия TLS</displayName>
+  <description>Публичные сертификаты CA, управляемые GPUpdate в ALT Linux</description>
+  <resources>
+    <stringTable>
+      <string id="ALT_Certificates">Сертификаты</string>
+      <string id="TrustedCA">Добавить доверенные сертификаты CA</string>
+      <string id="TrustedCA_Help">Политика компьютера добавляет публичные сертификаты CA в системное хранилище доверия TLS. Это влияет на все приложения, использующие это хранилище. Добавляйте только CA, которым нужно доверять на всей машине.
+
+Нужен gpupdate/gpoa-lib со встроенным CertificatesApplier. Включите Plugins=1 и явно добавьте CertificatesApplier в компьютерный PluginsList. Одного Plugins=1 недостаточно для изменения доверия. Отдельный RPM gpoa-plugin-certificates не требуется. Если Packages должен ждать корректной конфигурации CA, добавьте certificates_applier в RequiredPluginsBeforePackages.
+
+Оба поля одной строки заполняются из одного файла публичного сертификата CA, например company-ca.crt. Один сертификат — одна строка. Не используйте сертификат HTTPS-сервера, закрытый ключ, цепочку сертификатов или URL.
+
+1. Получите файл DER. Расширение .crt не определяет формат: если файл начинается с -----BEGIN CERTIFICATE-----, это PEM. Для PEM выполните:
+openssl x509 -in company-ca.crt -outform DER -out company-ca.der
+Для бинарного DER выполните вместо этого:
+openssl x509 -inform DER -in company-ca.crt -outform DER -out company-ca.der
+
+2. Поле «Имя значения». Выполните команду и вставьте всю полученную строку:
+printf 'sha256-'; sha256sum company-ca.der | cut -d ' ' -f 1
+Команда уже добавляет обязательный префикс sha256- перед 64 цифрами шестнадцатеричного отпечатка. Плагин всегда считает SHA-256 от DER, независимо от алгоритма подписи самого сертификата. Отпечаток служит идентификатором CA и позволяет сверить содержимое. Перед сохранением GPO сверьте отпечаток по независимому доверенному каналу.
+
+3. Поле «Значение». Выполните команду и вставьте полученную строку Base64 без префикса sha256- и без заголовка PEM:
+base64 -w0 company-ca.der; printf '\n'
+Допускается до 32 сертификатов, каждый не более 4096 байт в DER.
+
+Сертификат передаётся вместе с компьютерной GPO в Registry.pol через SYSVOL; отдельная загрузка не требуется. Плагин работает только в Machine-контексте до Packages: проверяет отпечаток, срок действия и признак CA, сохраняет сертификат в /etc/pki/ca-trust/source/anchors/ и обновляет системное хранилище командой update-ca-trust extract. В User-проходе проверка обязательных условий только наблюдает машинное доверие и не устанавливает сертификаты.
+
+После снятия или отвязки последней GPO с этим CA плагин при следующем успешном применении компьютерных политик удалит только свой неизменённый файл и обновит хранилище. Если CA задаёт другая применимая GPO или тот же CA установлен вручную, доверие сохранится. Оставьте CertificatesApplier включённым через отдельную постоянно привязанную политику, чтобы он мог обработать снятие.</string>
+    </stringTable>
+    <presentationTable>
+      <presentation id="TrustedCA">
+        <listBox refId="Anchors">Публичные сертификаты CA (отпечаток и DER в Base64):</listBox>
+      </presentation>
+    </presentationTable>
+  </resources>
+</policyDefinitionResources>

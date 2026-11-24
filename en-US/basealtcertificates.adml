@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitionResources revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <displayName>System TLS trust policy</displayName>
+  <description>Public CA certificates managed by GPUpdate on ALT Linux</description>
+  <resources>
+    <stringTable>
+      <string id="ALT_Certificates">Certificates</string>
+      <string id="TrustedCA">Add trusted system CA certificates</string>
+      <string id="TrustedCA_Help">This computer policy adds public CA certificates to system TLS trust for all applications using that trust store. Only add CAs that are intended to be trusted system-wide.
+
+Requires gpupdate/gpoa-lib with the packaged CertificatesApplier. Enable Plugins=1 and explicitly include CertificatesApplier in the Machine PluginsList. Plugins=1 alone does not enable system trust changes. The old separate gpoa-plugin-certificates RPM is not required. If Packages must wait for valid CA configuration, include certificates_applier in RequiredPluginsBeforePackages.
+
+Fill both fields in a row from the same public CA certificate file, for example company-ca.crt. Use one row per certificate. Do not use the HTTPS server certificate, a private key, a certificate chain or a URL.
+
+1. Convert the file to DER. The .crt extension does not indicate the format: if the file starts with -----BEGIN CERTIFICATE-----, it is PEM. For PEM, run:
+openssl x509 -in company-ca.crt -outform DER -out company-ca.der
+For binary DER, run this instead:
+openssl x509 -inform DER -in company-ca.crt -outform DER -out company-ca.der
+
+2. Value name. Run this command and paste the entire output line:
+printf 'sha256-'; sha256sum company-ca.der | cut -d ' ' -f 1
+The command already adds the required sha256- prefix before the 64 hexadecimal digits of the fingerprint. The plugin always computes SHA-256 over DER, regardless of how the certificate itself is signed. The fingerprint identifies the CA and lets the plugin check its contents. Verify the fingerprint through an independent trusted channel before saving the GPO.
+
+3. Value. Run this command and paste the resulting Base64 line without the sha256- prefix or a PEM header:
+base64 -w0 company-ca.der; printf '\n'
+The policy can contain up to 32 certificates, each at most 4096 bytes in DER.
+
+The certificate arrives with the computer GPO in Registry.pol via SYSVOL; no separate download is required. The Machine-only plugin runs before Packages, checks the fingerprint, validity period and CA flag, saves the certificate under /etc/pki/ca-trust/source/anchors/ and runs update-ca-trust extract to update system trust. In a User pass, prerequisite status only observes Machine trust and never installs certificates.
+
+After removing or unlinking the last GPO that supplies this CA, the plugin removes only its own unchanged file and updates system trust on the next successful computer policy run. Trust remains if another applicable GPO still supplies the CA or the same CA was installed manually. Keep CertificatesApplier enabled through a separate persistent GPO so it can process removal.</string>
+    </stringTable>
+    <presentationTable>
+      <presentation id="TrustedCA">
+        <listBox refId="Anchors">Trusted public CA certificates (fingerprint and Base64 DER):</listBox>
+      </presentation>
+    </presentationTable>
+  </resources>
+</policyDefinitionResources>
