@@ -10,12 +10,16 @@
       <string id="ALT_GroupPolicies_Help">Group Policy settings.</string>
       <string id="GPOBranchFilter">Apply this GPO on selected ALT branches</string>
       <string id="GPOBranchFilter_Help">When enabled, this part of the GPO is
-applied only on the specified ALT branches. Enter one branch per row, for
-example p9, p10, p11 or sisyphus. At least one branch is required.
+applied only on the specified ALT branches. Enter one exact branch name per
+row. At least one branch is required.
+
+Examples: p9, p10, p11, p12, c9f2, c10f2, sisyphus, sisyphus_e2k,
+sisyphus_riscv64, sisyphus_loongarch64 and p11_loongarch64. A base branch
+does not include its architecture ports: list sisyphus and sisyphus_riscv64
+separately to allow both. The p10_e2k branch is not supported by this filter.
 
 Configure this setting separately for Computer and User Configuration.
-When disabled or not configured, there is no branch restriction.
-Requires a gpupdate version that supports the branch filter.</string>
+When disabled or not configured, there is no branch restriction.</string>
 
       <string id="ALT_GPUpdateAppliers">GPUpdate Mechanisms</string>
       <string id="ALT_GPUpdateAppliers_Help">Group Policy update appliers settings.</string>
