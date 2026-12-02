@@ -370,6 +370,17 @@ The characters "#" and ";" are not supported because they are used to denote com
 Note: When this policy is enabled, the INI file format may not comply with the standard specification. This may lead to incompatibility with applications that use the classic INI file processing rules and cause unpredictable behavior.
 
       </string>
+      <string id="IniFilesWriteEmptyValues">Write empty INI values without quotation marks</string>
+      <string id="IniFilesWriteEmptyValues_help">This policy determines how gpupdate writes empty string values when applying INI file settings configured through the Group Policy Editor.
+
+If this policy is enabled, empty string values are written without quotation marks (param = ). The key is retained.
+
+If this policy is disabled or not configured, the existing behavior is preserved: empty string values are enclosed in quotation marks (param = "").
+
+This computer setting applies to both computer and user INI file processing. Changing it causes matching entries to be rewritten, except for entries already applied with the "Apply once and do not reapply" option.
+
+Spaces around the equals sign are retained. Quoting of non-empty values and empty elements within lists is not changed. The setting affects all empty string values in an INI file when that file is rewritten.
+      </string>
       <string id="SecurePermissionsDisabled">Disable enforcement of secure permissions and ownership for files</string>
       <string id="SecurePermissionsDisabled_help">This policy allows you to disable enforcement of secure permissions (chmod) and ownership (chown) for files deployed through Group Policy.
 

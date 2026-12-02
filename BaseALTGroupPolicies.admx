@@ -717,6 +717,20 @@
         <decimal value="0"/>
       </disabledValue>
     </policy>
+    <policy class="Machine" displayName="$(string.IniFilesWriteEmptyValues)"
+      explainText="$(string.IniFilesWriteEmptyValues_help)"
+      key="Software/BaseALT/Policies/GPUpdate"
+      valueName="IniFilesWriteEmptyValues"
+      name="IniFilesWriteEmptyValues">
+      <parentCategory ref="ALT_IniFiles"/>
+      <supportedOn ref="system:SUPPORTED_AltP11"/>
+      <enabledValue>
+        <decimal value="1"/>
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0"/>
+      </disabledValue>
+    </policy>
     <policy class="Machine" displayName="$(string.SecurePermissionsDisabled)"
       explainText="$(string.SecurePermissionsDisabled_help)"
       key="Software/BaseALT/Policies/GroupPolicies/Files"
