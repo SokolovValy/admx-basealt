@@ -51,9 +51,17 @@ class CertificatesTemplatesTest(unittest.TestCase):
         for locale in ('en-US', 'ru-RU'):
             resources = ET.parse(REPO / locale / 'basealtcertificates.adml')
             help_text = resources.find('.//p:string[@id="TrustedCA_Help"]', NS).text
-            for setting in ('Plugins=1', 'PluginsList', 'CertificatesApplier',
-                            'RequiredPluginsBeforePackages', 'certificates_applier'):
+            for setting in ('Plugins=1', 'PluginsList', 'CertificatesApplier'):
                 self.assertIn(setting, help_text, locale)
+
+    def test_help_explains_that_user_packages_does_not_check_machine_trust(self):
+        for locale, phrase in (
+                ('en-US', 'neither applied nor checked automatically'),
+                ('ru-RU', 'не применяется и автоматически не проверяется')):
+            with self.subTest(locale=locale):
+                resources = ET.parse(REPO / locale / 'basealtcertificates.adml')
+                help_text = resources.find('.//p:string[@id="TrustedCA_Help"]', NS).text
+                self.assertIn(phrase, help_text)
 
     def test_help_limits_the_combined_machine_configuration(self):
         for locale, phrase in (
