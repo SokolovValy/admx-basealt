@@ -626,6 +626,19 @@
         <list id="PluginsListSetter" key="Software\BaseALT\Policies\GPUpdate\Pluginslist" additive="true"/>
       </elements>
     </policy>
+    <policy class="Both" displayName="$(string.RequiredPluginsBeforePackages)"
+            explainText="$(string.RequiredPluginsBeforePackages_Help)"
+            name="RequiredPluginsBeforePackages"
+            key="Software\BaseALT\Policies\GPUpdate"
+            presentation="$(presentation.RequiredPluginsBeforePackages)">
+      <parentCategory ref="ALT_GroupPolicies"/>
+      <supportedOn ref="system:SUPPORTED_AltP11"/>
+      <elements>
+        <list id="RequiredPluginsBeforePackagesSetter"
+              key="Software\BaseALT\Policies\GPUpdate\RequiredPluginsBeforePackages"
+              additive="true"/>
+      </elements>
+    </policy>
     <policy class="Machine" displayName="$(string.gpupdate_filescopy_applier)"
             explainText="$(string.gpupdate_filescopy_applier_help)"
             key="Software\BaseALT\Policies\GroupPolicies"
