@@ -9,7 +9,7 @@
       <string id="TrustedCA">Add trusted system CA certificates</string>
       <string id="TrustedCA_Help">This computer policy adds public CA certificates to system TLS trust for all applications using that trust store. Only add CAs that are intended to be trusted system-wide.
 
-Requires gpupdate/gpoa-lib with the packaged CertificatesApplier. Enable Plugins=1 and explicitly include CertificatesApplier in the Machine PluginsList. Plugins=1 alone does not enable system trust changes. No separate plugin RPM is needed. If Packages must wait for valid CA configuration, include certificates_applier in the "Require plugin readiness before package operations" policy (RequiredPluginsBeforePackages).
+Requires gpupdate/gpoa-lib with the packaged CertificatesApplier. Enable Plugins=1 and explicitly include CertificatesApplier in the Machine PluginsList. Plugins=1 alone does not enable system trust changes. No separate plugin RPM is needed.
 
 Fill both fields in a row from the same public CA certificate file, for example company-ca.crt. Use one row per certificate. Do not use the HTTPS server certificate, a private key, a certificate chain or a URL.
 
@@ -26,7 +26,7 @@ The command already adds the required sha256- prefix before the 64 hexadecimal d
 base64 -w0 company-ca.der; printf '\n'
 The effective Machine configuration may contain at most 32 distinct certificates in total across all applicable GPOs, local policy and mapped Windows Root policies; each certificate is limited to 4096 bytes in DER. Exceeding the total prevents CA policy application.
 
-The certificate arrives with the computer GPO in Registry.pol via SYSVOL; no separate download is required. The Machine-only plugin runs before Packages, checks the fingerprint, validity period and CA flag, saves the certificate under /etc/pki/ca-trust/source/anchors/ and runs update-ca-trust extract to update system trust. In a User pass, prerequisite status only observes Machine trust and never installs certificates.
+The certificate arrives with the computer GPO in Registry.pol via SYSVOL; no separate download is required. The Machine-only plugin runs before Packages, checks the fingerprint, validity period and CA flag, saves the certificate under /etc/pki/ca-trust/source/anchors/ and runs update-ca-trust extract to update system trust. Plugin execution failures block Machine Packages; individual invalid CA rows may be skipped with a warning while valid rows take effect. In a User pass, this Machine-only plugin is neither applied nor checked automatically; User Packages uses existing system trust.
 
 After removing or unlinking the last GPO that supplies this CA, the plugin removes only its own unchanged file and updates system trust on the next successful computer policy run. Trust remains if another applicable GPO still supplies the CA or the same CA was installed manually. Keep CertificatesApplier enabled through a separate persistent GPO so it can process removal.</string>
     </stringTable>

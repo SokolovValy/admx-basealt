@@ -314,17 +314,6 @@ If the policy is disabled or not configured, the names of symbolic links to moun
 The "net." prefix is ​​removed from the link names depending on the selected options.
 
       </string>
-      <string id="RequiredPluginsBeforePackages">Require plugin readiness before package operations</string>
-      <string id="RequiredPluginsBeforePackages_Help">This policy lists the early plugins that must confirm readiness before the Packages mechanism runs. Requires gpupdate/gpoa-lib 0.16.5 or later.
-
-When enabled, enter one case-sensitive Python module name per row, without the .py suffix, for example certificates_applier or source_applier. Do not enter class names such as CertificatesApplier: those belong in PluginsList. The effective list may contain up to 256 entries. Names may contain Latin letters, digits and underscores and must start with a letter or underscore.
-
-This list does not install or activate plugins. Enable Plugins=1 and allow the plugins in PluginsList in the applicable context. CertificatesApplier also requires explicit inclusion in the Machine PluginsList. If a required plugin is missing, disabled or does not confirm complete readiness, Packages is blocked; independent mechanisms continue.
-
-Configure this setting separately for Computer and User Configuration. In a User pass, a required Machine-only plugin is checked read-only against Machine configuration and is never applied as Machine. Both Machine and User activation settings must permit it.
-
-When disabled or not configured, this policy adds no prerequisites. Early plugin failures may still block Packages. Readiness does not certify repository availability or current APT indexes; Packages still refreshes indexes before package actions.
-      </string>
       <string id="UserPolicyMode">Configure user Group Policy loopback processing mode</string>
       <string id="UserPolicyMode_Help">This policy setting directs the system to apply the set of Group Policy objects for the computer to any user who logs on to a computer affected by this setting.
 It is intended for special-use computers, such as those in public places, laboratories, and classrooms, where you must modify the user setting based on the computer that is being used.
@@ -447,9 +436,6 @@ Requires gpupdate 0.16.4 or later and the control parameter management mechanism
       </presentation>
       <presentation id="PluginsList-pr">
         <listBox refId="PluginsListSetter">Plugins list:</listBox>
-      </presentation>
-      <presentation id="RequiredPluginsBeforePackages">
-        <listBox refId="RequiredPluginsBeforePackagesSetter">Required early plugin modules:</listBox>
       </presentation>
     </presentationTable>
   </resources>
