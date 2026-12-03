@@ -54,3 +54,13 @@ class CertificatesTemplatesTest(unittest.TestCase):
             for setting in ('Plugins=1', 'PluginsList', 'CertificatesApplier',
                             'RequiredPluginsBeforePackages', 'certificates_applier'):
                 self.assertIn(setting, help_text, locale)
+
+    def test_help_limits_the_combined_machine_configuration(self):
+        for locale, phrase in (
+                ('en-US', 'at most 32 distinct certificates in total'),
+                ('ru-RU', 'суммарно до 32 различных сертификатов')):
+            with self.subTest(locale=locale):
+                resources = ET.parse(REPO / locale / 'basealtcertificates.adml')
+                help_text = resources.find('.//p:string[@id="TrustedCA_Help"]', NS).text
+                for text in (phrase, 'GPO', 'Windows Root', '4096'):
+                    self.assertIn(text, help_text)

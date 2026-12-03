@@ -35,5 +35,20 @@ class IniTemplatesTest(unittest.TestCase):
                     resource, = resources.findall(f'.//p:string[@id="{resource_id}"]', NS)
                     self.assertTrue(resource.text.strip())
                 help_text = resources.find(f'.//p:string[@id="{POLICY}_help"]', NS).text
-                self.assertIn('param = ', help_text)
+                self.assertIn('(param=)', help_text)
                 self.assertIn('param = ""', help_text)
+                self.assertNotIn('(param = )', help_text)
+
+    def test_empty_values_help_describes_normalization_and_apply_once(self):
+        for locale, phrases in (
+                ('en-US', ('even if the setting has not changed',
+                           'Apply once and do not reapply',
+                           'without quotation marks or spaces around the equals sign')),
+                ('ru-RU', ('даже если настройка не менялась',
+                           'Применить один раз и не применять повторно',
+                           'без кавычек и пробелов вокруг знака равенства'))):
+            with self.subTest(locale=locale):
+                resources = ET.parse(REPO / locale / 'basealtgrouppolicies.adml')
+                help_text = resources.find(f'.//p:string[@id="{POLICY}_help"]', NS).text
+                for phrase in phrases:
+                    self.assertIn(phrase, help_text)
